@@ -9,6 +9,1550 @@
       "source_region": "Other",
       "summary": "<img src=\"https://spectrum.ieee.org/media-library/an-illustration-of-stylized-people-wearing-business-casual-clothing.webp?id=62078755&amp;width=1245&amp;height=700&amp;coordinates=0%2C112%2C0%2C113\" /><br /><br /><p><em>This article is crossposted from </em>IEEE Spectrum<em>\u2019s careers newsletter. <a href=\"https://engage.ieee.org/Career-Alert-Sign-Up.html\" rel=\"noopener noreferrer\" target=\"_blank\"><em>Sign up now</em></a><em> to get insider tips, expert advice, and practical strategies, <em><em>written i<em>n partnership with tech career development company <a href=\"https://jointaro.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Taro</a> and </em></em></em>delivered to your inbox for free!</em></em></p><p>As we enter 2026, we\u2019re taking a look back at the top pieces of advice we shared in the Career Alert newsletter last year. Whether you\u2019re looking for a new job or seeking strategies to excel in your current role, read on for the three most popular recommendations that could help advance your career.<br /></p><h2><a href=\"https://spectrum.ieee.org/getting-past-procastination\" target=\"_blank\">1. Getting Past Procrastination</a></h2><p>Across a decade working at hypergrowth tech companies like Meta and Pinterest, I constantly struggled with procrastination. I\u2019d be assigned an important project, but I simply couldn\u2019t get myself to start it. The source of my distraction varied\u2014I would constantly check my email, read random documentation, or even scroll through my social feeds. But the result was the same: I felt a deep sense of dread that I was not making progress on the things that mattered.</p><p>At the end of the day, time is the only resource that matters. With every minute, you are making a decision about how to spend your life. Most of the ways people spend their time are ineffective. Especially in the tech world, our tasks and tools are constantly changing, so we must be able to adapt. What separates the best engineers from the rest of the pack is that they create systems that allow them to be consistently productive.</p><p>Here\u2019s the core idea that changed my perspective on productivity: Action leads to motivation, not the other way around. You should not check your email or scroll Instagram while you wait for motivation to \u201chit you.\u201d Instead, just start doing something, anything, that makes progress toward your goal, and you\u2019ll find that motivation will follow.\u2026</p><p><em><em>Read the full newsletter </em></em><a href=\"https://spectrum.ieee.org/getting-past-procastination\" target=\"_self\"><em><em>here</em></em></a><em><em>.</em></em></p><h2><a href=\"https://spectrum.ieee.org/improving-interview-odds\" target=\"_blank\">2. Improve Your Chances of Landing That Job Interview</a></h2><p>One of my close friends is a hiring manager at Google. She recently posted about an open position on her team and was immediately overwhelmed with applications. We\u2019re talking about thousands of applicants within days.</p><p>What surprised me most, however, was the horrendous quality of the average submission. Most applicants were obviously unqualified or had concocted entirely fake profiles. The use of generative AI to automatically fill out (and, in some cases, even submit) applications is harmful to everyone; employers are unable to filter through the noise, and legitimate candidates have a harder time getting noticed\u2014much less advancing to an interview.</p><p>So how can job seekers stand out among the deluge of candidates? When there are hundreds or thousands of applicants, the best way to distinguish yourself is by leveraging your network.</p><p>With AI, anyone with a computer can trivially apply to thousands of jobs. On the other hand, people are restricted by Dunbar\u2019s number\u2014the idea that humans can maintain stable social relationships with only about 150 people. Being one of those 150 people is harder, but it also carries more weight than a soulless job application.</p><p><em><em>Read the full newsletter </em></em><a href=\"https://spectrum.ieee.org/improving-interview-odds\" target=\"_self\"><em><em>here</em></em></a><em><em>.</em></em></p><h2><a href=\"https://spectrum.ieee.org/learning-coding-age-of-ai\" target=\"_blank\">3. Learning to Code Still Matters in the Age of AI</a></h2><p>Cursor, the AI-native code editor, <a href=\"https://x.com/amanrsanger/status/1916968123535880684\" rel=\"noopener noreferrer\" target=\"_blank\">recently reported</a> that it writes nearly a billion lines of code daily. That\u2019s one billion lines of production-grade code accepted by users every single day. If we generously assume that a strong engineer writes a thousand lines of code in a day, Cursor is doing the equivalent work of a million developers. (For context, while working at Pinterest and Meta, I\u2019d typically write less than 100 lines of code per day.)</p><p>There are only about 25 million software developers worldwide! Naively, it appears that Cursor is making a meaningful percentage of coders obsolete.</p><p>This begs the question: Is it even worth learning to code anymore?</p><p>The answer is a resounding \u201cyes.\u201d The above fear-based analysis of Cursor misses several important points.\u2026</p><p><em><em>Read the full newsletter </em></em><a href=\"https://spectrum.ieee.org/learning-coding-age-of-ai\" target=\"_self\"><em><em>here</em></em></a><em><em>. </em></em></p><p>\u2014Rahul<br /></p>",
       "date": "2026-01-15"
+    },
+    {
+      "article_id": "c80046d83e4015c5d8b698929458131e",
+      "source": "Nokia",
+      "category": "Vendor & Carrier Trials",
+      "title": "Nokia strengthens partnership with Aalto University with \u20ac1.5 million donation and expanded R&D collaboration for future technology research and talent",
+      "link": "https://www.nokia.com/newsroom/nokia-strengthens-partnership-with-aalto-university-with-15-million-donation-and-expanded-rd-collaboration-for-future-technology-research-and-talent/",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "Nokia has expanded its strategic R&D partnership with Finland's Aalto University through a \u20ac1.5 million donation and a commitment of \u20ac1.3 million in annual R&D investment. The collaboration focuses on 6G, AI-native networks, radio technologies, and resilient connectivity for public, industrial, and defense sectors, serving as a critical talent and innovation engine for the European 6G ecosystem.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "security & trust fabrics",
+          "network automation",
+          "sustainability",
+          "cloud-edge integration"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 3,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 1,
+          "ecosystem_maturity": 4
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 1,
+          "EU": 5,
+          "China": 1,
+          "Japan": 1,
+          "Korea": 1,
+          "India": 1
+        },
+        "emerging_concepts": [
+          "Network resilience for defense (AETHER initiative)",
+          "6G energy-efficient networks (6G Power project)",
+          "REINs-6G (Network Resilience Focus)",
+          "Deep technology talent ecosystems",
+          "Hexa-X-II European 6G flagship"
+        ],
+        "key_evidence": [
+          "Nokia is donating \u20ac1.5 million to Aalto University and investing ~\u20ac1.3 million annually in joint R&D.",
+          "Aalto University is a key participant in the Nokia-led Hexa-X-II, the European 6G flagship research initiative.",
+          "Collaboration focuses on intelligent networks, 6G, radio/antenna technologies, semiconductors, and AI/ML.",
+          "The partnership includes the AETHER initiative, which bridges 6G research with defense-related applications.",
+          "Aalto University is Nokia's most active university research partner with over 400 joint projects since 2010."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "",
+          "working_groups": []
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "Nokia today announced plans to donate \u20ac1.5 million to Finland\u2019s Aalto University, strengthening one of its most important academic partnerships and supporting research and education in technologies that will shape the future of connectivity. In parallel, Nokia has committed to continue and increase its R&D collaboration with Aalto University, focusing on projects worth approximately \u20ac1.3 million annually across multiple research areas. The planned donation and strengthened R&D investments build on decades of collaboration between Nokia and Aalto University. Aalto is Nokia\u2019s most active university research partner, with the relationship spanning joint research, education programs, doctoral schools and the development of future technology talent. The partnership brings together Nokia\u2019s technology expertise with Aalto University\u2019s multidisciplinary research capabilities across areas including intelligent networks and 6G, radio and antenna technologies, semiconductors, AI and machine learning and multimedia. AI and intelligence are increasingly fundamental enablers across these research areas. Advancing intelligent and resilient networks Nokia and Aalto University have already worked together on over 400 joint research projects since 2010. One example is the intelligent and energy-efficient networks through the Business Finland-funded 6G Power project. The collaboration continues through REINs-6G, which adds a focus on network resilience. Aalto also participated in Hexa-X-II, the Nokia-led European 6G flagship research initiative that concluded in 2025. Nokia and Aalto are meanwhile expanding collaboration on resilient connectivity through publicly funded research involving academia and industry in Finland and Sweden. The work considers the resilience requirements of different network environments, including public operators, industrial, public safety and defense networks. The existing Nokia-Aalto collaboration also includes the Business Finland-funded AETHER initiative, which brings Nokia, Aalto and ecosystem partners together around defense-related research. Aalto University is also an active participant in Nokia\u2019s Veturi ecosystem initiatives through several Co-Innovation projects. These projects extend the partnership across a broader network of academic and industry collaborators and support research aligned with Nokia\u2019s Veturi program. Developing Finland\u2019s next generation of technology talent As an innovation university, Aalto creates cutting-edge knowledge and solutions to renew industries and plays an important role in Nokia\u2019s talent ecosystem in Finland. At Nokia\u2019s Espoo site, Aalto is the most common educational background among employees. Nokia currently employs over 400 Aalto graduates and in 2025 Nokia Finland hosted more than 400 trainees, with a significant proportion coming from Aalto University. Through the expanded cooperation, Nokia and Aalto University aim to strengthen the bridge between fundamental research, applied innovation and commercial technology development, while supporting Finland\u2019s position as a leading center for communications and deep technology research.",
+      "date": "2026-11-12",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "0b2cea87d0d4c46a65328faa84255e37",
+      "source": "SNS JU",
+      "category": "Policy & Alliances",
+      "title": "Europe\u2019s 6G Future: SNS JU Projects in Action",
+      "link": "https://smart-networks.europa.eu/europes-6g-future-sns-ju-projects-in-action/",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "This article outlines the European Smart Networks and Services Joint Undertaking (SNS JU) strategy, focusing on its role in driving Europe's 6G research and development. It highlights the collaborative efforts between public and private sectors to establish technological sovereignty and global leadership in the transition from 5G to 6G.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "network automation",
+          "sustainability",
+          "spectrum & policy",
+          "standardization",
+          "cloud-edge integration",
+          "ISAC",
+          "NTN",
+          "security & trust fabrics"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 4,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 3,
+          "ecosystem_maturity": 4
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 2,
+          "EU": 5,
+          "China": 3,
+          "Japan": 2,
+          "Korea": 2,
+          "India": 1
+        },
+        "emerging_concepts": [
+          "Technological Sovereignty",
+          "Green 6G",
+          "AI-managed service orchestration",
+          "Integrated Sensing and Communication (ISAC)",
+          "Federated 6G testbeds"
+        ],
+        "key_evidence": [
+          "The SNS JU represents a public-private partnership with a budget exceeding 900 million Euros.",
+          "Focus on building a unified European 6G ecosystem to reduce dependency on foreign technology.",
+          "Strategic mission to influence 3GPP and ITU-R (IMT-2030) standardization roadmaps.",
+          "Execution of dozens of R&I projects targeting zero-energy devices and cloud-native architectures."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-20",
+          "working_groups": [
+            "RAN1",
+            "SA2",
+            "SA6"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "The Smart Networks and Services Joint Undertaking (SNS JU) is a European public-private partnership supporting the development of advanced 5G and 6G technologies and strengthening Europe\u2019s technological leadership. As one [\u2026] The post Europe\u2019s 6G Future: SNS JU Projects in Action appeared first on SNS JU .",
+      "date": "2026-11-11",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "0860cf40d4150f1f237f6b470ccfe6cd",
+      "source": "ArXiv CS Networking",
+      "category": "Academic Research",
+      "title": "Semantic-Aware Communications in Industrial IoT:What Can Be Tested Today, and What Is Missing?",
+      "link": "https://arxiv.org/abs/2611.12391v1",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "Other",
+        "summary": "This article evaluates the readiness of current testing frameworks for semantic-aware communications in 6G Industrial IoT (IIoT). It identifies five critical gaps in existing simulators and testbeds, proposing a new 'semantic importance' metric and a specialized ns-3 based toolchain to support context-driven design and task-centric networking in factory environments.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "semantic communications",
+          "network automation",
+          "AI-native RAN",
+          "cloud-edge integration",
+          "sustainability"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 3,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 1,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 3,
+          "EU": 4,
+          "China": 4,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "semantic importance score",
+          "context-driven design",
+          "task-centric networking",
+          "semantic-aware toolchain",
+          "ns-3 semantic emulation"
+        ],
+        "key_evidence": [
+          "Identifies five specific gaps in existing 6G IIoT testing tools.",
+          "Argues that classical bit-level networking wastes time and energy in factory environments.",
+          "Introduces a metric to score how much a message matters to a specific task.",
+          "Develops a four-component toolchain built around the ns-3 simulator for 6G scenarios."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-20",
+          "working_groups": [
+            "SA2",
+            "RAN2",
+            "SA6"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "Other",
+      "summary": "Classical networks treat every bit as equally important, which wastes time and energy in factories and requires extra traffic engineering for critical traffic. Semantic communications send only what a task needs, but how can they be tested under realistic conditions? This paper examines what can be tested today in 6G industrial IoT, that is, networks of factory machines, robots, and sensors, and what is still missing. It introduces semantic importance, a score attached to each message that states how much the message matters, and uses it in a context-driven design to derive eight testing needs. Existing simulators, emulators, testbeds, codecs, and learning frameworks are assessed against these needs, which reveals five gaps. We propose a toolchain of four components built around the ns-3 simulator for simulated and emulated scenarios.",
+      "date": "2026-11-09",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "5fa5c206925dfaf34c62651ef4198fae",
+      "source": "SNS JU",
+      "category": "Policy & Alliances",
+      "title": "6G-DISAC Final Workshop: 6G for Distributed Intelligent Sensing and Communication \u2013 Technology Transfer Workshop",
+      "link": "https://smart-networks.europa.eu/6g-disac-final-workshop-6g-for-distributed-intelligent-sensing-and-communication-technology-transfer-workshop/",
+      "score": 5,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "The 6G-DISAC Final Workshop focuses on the integration of sensing and communication (ISAC) using distributed intelligence within 6G networks. It highlights the transition from theoretical research to technology transfer, emphasizing how networks can move beyond connectivity to perceive and interpret their environment.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "ISAC",
+          "AI-native RAN",
+          "cloud-edge integration",
+          "network automation",
+          "standardization"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 3,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 2,
+          "ecosystem_maturity": 3
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 2,
+          "EU": 5,
+          "China": 3,
+          "Japan": 2,
+          "Korea": 2,
+          "India": 1
+        },
+        "emerging_concepts": [
+          "Distributed Intelligent Sensing and Communication (DISAC)",
+          "Sensing as a Service",
+          "Distributed Intelligence for environment awareness",
+          "Technology Transfer in 6G R&D",
+          "Beyond connectivity paradigm"
+        ],
+        "key_evidence": [
+          "The 6G-DISAC project is part of the Smart Networks and Services Joint Undertaking (SNS JU).",
+          "Focuses on how 6G networks can sense and understand the world around them.",
+          "The workshop marks a transition point from research to technology transfer.",
+          "Emphasizes distributed intelligence as a core architectual component for 6G."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Release 21",
+          "working_groups": [
+            "RAN1",
+            "SA2"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "Beyond connectivity: what if 6G networks could also sense and understand the world around us? Join the 6G-DISAC Final Workshop to discover how distributed intelligence is shaping the future of [\u2026] The post 6G-DISAC Final Workshop: 6G for Distributed Intelligent Sensing and Communication \u2013 Technology Transfer Workshop appeared first on SNS JU .",
+      "date": "2026-11-09",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "277e1078dcab7123c46de529e5140281",
+      "source": "Light Reading",
+      "category": "Industry Media",
+      "title": "Verizon CTO assesses 7GHz band for 6G after first call in the field",
+      "link": "https://www.lightreading.com/6g/verizon-cto-assesses-7ghz-band-for-6g-after-first-call-in-the-field",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "US",
+        "summary": "Verizon CTO Yago Tenorio reported that initial field tests for 6G in the 7GHz band (upper mid-band) showed disappointing indoor penetration performance. These findings indicate significant propagation challenges for 6G if carriers rely on this spectrum for wide-area coverage without massive densification.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "spectrum & policy",
+          "standardization"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 3,
+          "standardization_influence": 4,
+          "industrial_deployment": 1,
+          "spectrum_policy_signal": 5,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "mid-term (2028\u20132032)",
+        "world_power_impact": {
+          "US": 5,
+          "EU": 4,
+          "China": 4,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "7GHz upper mid-band propagation",
+          "Indoor penetration deficit",
+          "Spectrum-driven 6G densification",
+          "6G field validation"
+        ],
+        "key_evidence": [
+          "Verizon CTO Yago Tenorio describes initial field test findings as 'not super encouraging'.",
+          "The test focused specifically on the 7GHz band for potential 6G use.",
+          "Indoor penetration was highlighted as a primary technical weakness in the 7GHz range.",
+          "This represents one of the first publicly disclosed carrier field tests for 6G-era spectrum."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-21",
+          "working_groups": [
+            "RAN4"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "US",
+      "summary": "Verizon CTO Yago Tenorio shares initial finding from the carrier's 6G field tests using 7GHz and it's 'not super encouraging' for indoor penetration.",
+      "date": "2026-11-09",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "7173095658d35187201189e0739aad4d",
+      "source": "Light Reading",
+      "category": "Industry Media",
+      "title": "Rakuten and AST form D2D joint venture in Japan",
+      "link": "https://www.lightreading.com/satellite/rakuten-and-ast-form-d2d-joint-venture-in-japan",
+      "score": 2,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "Japan",
+        "summary": "Rakuten and AST SpaceMobile have established a joint venture to deploy satellite-based direct-to-device (D2D) services in Japan, supported by $1 billion in government funding. This move aligns with a broader Japanese initiative, including NTT, to build a domestic satellite mega-constellation to ensure ubiquitous connectivity, a core pillar of the IMT-2030 (6G) vision.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "NTN",
+          "spectrum & policy",
+          "device ecosystem",
+          "standardization"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 3,
+          "standardization_influence": 3,
+          "industrial_deployment": 5,
+          "spectrum_policy_signal": 5,
+          "ecosystem_maturity": 4
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 3,
+          "EU": 1,
+          "China": 2,
+          "Japan": 5,
+          "Korea": 2,
+          "India": 1
+        },
+        "emerging_concepts": [
+          "Satellite Direct-to-Device (D2D)",
+          "Satellite Mega-constellation",
+          "Non-Terrestrial Network (NTN) integration",
+          "Space-based ubiquitous coverage"
+        ],
+        "key_evidence": [
+          "Formation of a Rakuten and AST SpaceMobile joint venture specifically for the Japanese market.",
+          "Japanese government commitment of $1 billion to support satellite-to-phone technology.",
+          "Involvement of NTT and other Japanese majors in exploring a new satellite mega-constellation.",
+          "Strategic focus on eliminating mobile dead zones using space-based infrastructure."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [
+            "FS_NTN_6G",
+            "NR_NTN_solutions"
+          ],
+          "target_release": "Rel-19",
+          "working_groups": [
+            "RAN1",
+            "RAN2",
+            "SA2"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "Japan",
+      "summary": "Backed by $1 billion from Japan government, Rakuten and AST set up a satellite direct-to-device JV as a group of Japanese companies including NTT announce they're exploring plans for a new satellite mega-constellation.",
+      "date": "2026-11-09",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "10946373fa33c4c6e17d117c260e288d",
+      "source": "Nokia",
+      "category": "Vendor & Carrier Trials",
+      "title": "Nokia Global Network Traffic Report forecasts AI will drive nearly half of global traffic in 2035",
+      "link": "https://www.nokia.com/newsroom/nokia-global-network-traffic-report-forecasts-ai-will-drive-nearly-half-of-global-traffic-in-2035/",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "Nokia's Global Network Traffic Report (2026-2035) predicts a paradigm shift in network architecture driven by AI, which is expected to account for 44% of total traffic by 2035. The report highlights the emergence of 'Physical AI' (robotics/autonomous vehicles) requiring massive uplink capacity and 'Agentic AI' necessitating distributed processing via an 'AI Grid' to meet low-latency and data sovereignty requirements.",
+        "overall_6g_importance": 9,
+        "6g_topics": [
+          "AI-native RAN",
+          "network automation",
+          "cloud-edge integration",
+          "device ecosystem",
+          "spectrum & policy"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 4,
+          "standardization_influence": 4,
+          "industrial_deployment": 3,
+          "spectrum_policy_signal": 4,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "long-term",
+        "world_power_impact": {
+          "US": 4,
+          "EU": 5,
+          "China": 4,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 3
+        },
+        "emerging_concepts": [
+          "AI Grid",
+          "Physical AI (Uplink-dominant)",
+          "Agentic AI traffic",
+          "AI-native traffic distribution",
+          "Uplink-centric network architecture"
+        ],
+        "key_evidence": [
+          "AI is projected to drive 44% of global network traffic by 2035.",
+          "Physical AI applications will generate more than 90% of their traffic over the network uplink by 2035.",
+          "Total network traffic is projected to nearly quadruple from 2026 to 2035, reaching 3,789 exabytes per month.",
+          "Edge and metro core infrastructure are projected to serve 36% of all AI-native traffic by 2035.",
+          "Agentic AI traffic is expected to reach 160 times its 2026 levels by 2035."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Release 21",
+          "working_groups": [
+            "SA2",
+            "RAN1",
+            "RAN2",
+            "SA6"
+          ]
+        },
+        "impact_score": 9
+      },
+      "source_region": "EU",
+      "summary": "Espoo, Finland \u2013 Nokia today published its Global Network Traffic Report, forecasting that AI will drive nearly half of global network traffic in 2035. The findings show networks will increasingly need to serve connected machines as well as people, with AI driving greater uplink demand, faster response times and more processing closer to users and devices. By 2035, Nokia projects that total network traffic will nearly quadruple from 2026 levels to almost 3,789 exabytes (EB) per month, with 44% of that traffic driven by AI. The increasing adoption of autonomous AI agents and connected machines will challenge networks built primarily for downloads, increasing demand for upload capacity and real-time responses. Physical AI applications, including robots and vehicles that interact with their surroundings, are projected to generate more than 90% of their traffic over the network uplink by 2035. Starting from a small base, agentic AI traffic is projected to reach 160 times its 2026 levels in 2035, while physical AI traffic is expected to reach 105 times its 2026 level over the same period. These projected workloads will require networks that support differing needs, from bulk uploads to continuous, real-time connections. The report also forecasts a shift in where AI data is processed by 2035. While most AI traffic is expected to remain within the central cloud, edge and metro core infrastructure is projected to serve 36% of all AI-native traffic by 2035 as agentic and physical AI applications rise in prominence. More efficient models, low-latency requirements and data sovereignty needs are expected to bring intelligence and inferencing closer to users and devices, supporting a more distributed infrastructure known as the AI grid. Beyond AI, the report projects that fixed wireless access (FWA) will generate more than one-third of consumer cellular traffic by 2035 as connections and usage grow, expanding cellular networks\u2019 role in home broadband alongside mobile services. Nokia's Global Network Traffic Report (2026\u20132035) uses a bottom-up model of consumer, enterprise and AI traffic. It combines application usage, connected-device activity and agentic workflows with third-party research, expert review and Nokia lab testing and insights to assess traffic growth and characteristics, network distribution and potential uplink constraints. Resources and additional information Webpage: Nokia Global Network Traffic Report (2026-2035)",
+      "date": "2026-11-04",
+      "time_horizon": "long-term"
+    },
+    {
+      "article_id": "7878950814f53eb8095e7071f2edb8bc",
+      "source": "ArXiv CS Networking",
+      "category": "Academic Research",
+      "title": "Characterizing AI Service Traffic for 6G: An Open Testbed and Initial Results from 3GPP SA4",
+      "link": "https://arxiv.org/abs/2611.07250v1",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "Other",
+        "summary": "This article analyzes AI service traffic characterization as part of the 3GPP SA4 standardization process for 6G systems. It introduces an open testbed used to evaluate AI application behavior\u2014specifically personal assistant agents and tokenized video processing\u2014under various network conditions like jitter, packet loss, and latency, ultimately supporting the development of 3GPP TR 26.870.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "standardization",
+          "cloud-edge integration",
+          "network automation"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 4,
+          "standardization_influence": 5,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 1,
+          "ecosystem_maturity": 3
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 4,
+          "EU": 4,
+          "China": 4,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "AI Service Traffic Characterization",
+          "Uplink-to-Downlink Volume Ratios",
+          "Tokenized Video Network Tolerance",
+          "Deterministic Agent Signaling",
+          "Gilbert-Elliott Parameter Mapping for 6G"
+        ],
+        "key_evidence": [
+          "Uplink to downlink volume ratios for AI services span more than six orders of magnitude.",
+          "A personal assistant agent shows a ratio of 0.007 at its local interface but 0.50 on wide-area egress.",
+          "Network emulation results are captured in 3GPP SA4 draft Technical Report 26.870 version 0.6.2.",
+          "In tokenized video experiments, accuracy remains relatively stable through 10% independent uplink loss, changing by at most three correct answers out of 125.",
+          "The study highlights that per-packet jitter and correlated random-loss settings in emulators significantly affect AI service performance interpretation."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [
+            "TR 26.870"
+          ],
+          "work_items": [],
+          "target_release": "Release 19",
+          "working_groups": [
+            "SA4"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "Other",
+      "summary": "The design of sixth generation (6G) mobile systems requires measurements of artificial intelligence (AI) service traffic under controlled network conditions. The 3rd Generation Partnership Project (3GPP) Service and System Aspects Working Group 4 (SA4) documents such measurements in draft Technical Report 26.870. In this paper, we describe the open testbed used for the study and analyze the results recorded in version 0.6.2 and its companion workbook. The testbed combines network emulation, packet capture, application measurements, and scenario execution against hosted and self-hosted models. The reported uplink to downlink volume ratios span more than six orders of magnitude. A personal assistant agent has a ratio of 0.007 at its local control interface and 0.50 on its wide-area egress. Deterministic agent signaling follows the configured round-trip delay. In a tokenized video experiment with 125 questions per profile, the number of correct answers changes by at most three through 10% independent uplink loss. Larger losses reduce accuracy, but the available repetitions do not establish a tolerance threshold. We also analyze emulator behavior that affects the interpretation of the study. Per-packet jitter introduces reordering, correlated random-loss settings suppress rare loss events, and a Gilbert-Elliott parameter mapping changes the stationary loss rate. The results support characterization by scenario, measurement layer, and versioned network configuration.",
+      "date": "2026-11-04",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "64bf48a472cca690d17f1619b8e1caa4",
+      "source": "Ericsson",
+      "category": "Vendor & Carrier Trials",
+      "title": "Verizon and Ericsson partner to transform AI-native Autonomous Networks",
+      "link": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-partner-to-transform-ai-native-autonomous-networks",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "Verizon and Ericsson have collaborated to deploy AI-native autonomous network capabilities in a live field environment. Utilizing open and programmable interfaces and AI-powered rApps, the partnership demonstrated autonomous 24/7 closed-loop optimization, specifically using an Advanced Antenna System (AAS) Cell shaper to achieve significant throughput gains in both downlink and uplink.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "network automation",
+          "Open RAN",
+          "cloud-edge integration"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 3,
+          "standardization_influence": 4,
+          "industrial_deployment": 5,
+          "spectrum_policy_signal": 2,
+          "ecosystem_maturity": 4
+        },
+        "time_horizon": "near-term",
+        "world_power_impact": {
+          "US": 5,
+          "EU": 4,
+          "China": 3,
+          "Japan": 2,
+          "Korea": 2,
+          "India": 1
+        },
+        "emerging_concepts": [
+          "AI-native rApps",
+          "Autonomous 24/7 closed-loop optimization",
+          "AAS Cell Shaper",
+          "Programmable RAN interfaces",
+          "Service Management and Orchestration (SMO)"
+        ],
+        "key_evidence": [
+          "Field deployment achieved gains of up to 8.9% on Downlink data radio bearer throughput.",
+          "Achieved up to 8% improvement on Uplink UE throughput.",
+          "The solution is built on open and programmable interfaces, aligning with O-RAN principles.",
+          "Transformation toward AI-native networks is cited as a foundation for future autonomous RAN performance."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-18",
+          "working_groups": [
+            "RAN3"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "Realizing RAN network autonomy by building on open and programmable interfaces AI-native rApps\u2019 collaboration redefining what is possible in radio access network (RAN) performance and efficiency Field deployment of fully autonomous, 24/7 closed-loop optimization rApps such as the Advanced Antenna System (AAS) Cell shaper provided gains of up to 8.9% on Downlink data radio bearer throughput and up to 8% on Uplink UE throughput.",
+      "date": "2026-11-03",
+      "time_horizon": "near-term"
+    },
+    {
+      "article_id": "388cf1e8fc79875fea3d5a35f191dc5a",
+      "source": "SNS JU",
+      "title": "Five SNS JU sibling projects unite to amplify the impact of European 6G research",
+      "link": "https://smart-networks.europa.eu/five-sns-ju-sibling-projects-unite-to-amplify-the-impact-of-european-6g-research/",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "Five major European 6G research projects (6G-OPTICON, AGENTIC6G, MAGIC6G, PROSPERO, and SIXG) under the SNS JU framework have launched a formal collaboration initiative (Stream B-01-01) to synchronize R&D efforts, share findings, and strengthen the European Union's collective influence on global 6G standards.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "network automation",
+          "security & trust fabrics",
+          "standardization",
+          "cloud-edge integration"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 4,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 2,
+          "ecosystem_maturity": 3
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 2,
+          "EU": 5,
+          "China": 2,
+          "Japan": 2,
+          "Korea": 2,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "Sibling project collaboration",
+          "SNS JU Stream B alignment",
+          "Cross-consortium R&D synergy",
+          "European 6G technological sovereignty"
+        ],
+        "key_evidence": [
+          "Formal launch of Call 4 & 5 Stream B-01-01 collaboration initiative",
+          "Participation of five specific EU-funded projects: 6G-OPTICON, AGENTIC6G, MAGIC6G, PROSPERO, and SIXG",
+          "Direct oversight and funding by the Smart Networks and Services Joint Undertaking (SNS JU)",
+          "Strategy focused on amplifying the impact of European 6G research through targeted collaboration meetings"
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-21",
+          "working_groups": [
+            "RAN1",
+            "RAN2",
+            "SA2"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "6G-OPTICON, AGENTIC6G, MAGIC6G, PROSPERO and SIXG launch a Call 4 & 5 Stream B-01-01 collaboration initiative for targeted collaboration Stream B-01-01 Sibling Projects First Collaboration Meeting The five projects funded [\u2026] The post Five SNS JU sibling projects unite to amplify the impact of European 6G research appeared first on SNS JU .",
+      "date": "2026-11-02",
+      "category": "Policy & Alliances",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "527801bdbf7c4c4ba84fe902683e6e8c",
+      "source": "Ericsson",
+      "category": "Vendor & Carrier Trials",
+      "title": "Ericsson brings drone detection capabilities to mobile networks",
+      "link": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-brings-drone-detection-capabilities-to-mobile-networks",
+      "score": 2,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "Ericsson has unveiled an Integrated Sensing and Communication (ISAC) system designed to transform mobile networks into radar-like sensors for detecting and tracking objects, specifically targeting drone monitoring. This marks a significant move from theoretical 6G research into hardware-ready commercial pilots.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "ISAC",
+          "network automation",
+          "device ecosystem",
+          "standardization"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 4,
+          "standardization_influence": 4,
+          "industrial_deployment": 3,
+          "spectrum_policy_signal": 3,
+          "ecosystem_maturity": 3
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 3,
+          "EU": 5,
+          "China": 4,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "Integrated Sensing and Communication (ISAC)",
+          "Non-connected object tracking",
+          "Sensing-only commercial pilots",
+          "Network-based drone detection",
+          "Radar-as-a-Service"
+        ],
+        "key_evidence": [
+          "Ericsson introduces new Integrated Sensing and Communication (ISAC) System",
+          "Accurately detects and tracks moving objects such as drones not connected to the network",
+          "Sensing-only commercial pilots expected to begin in 2027",
+          "Wider scale sensing deployments expected to follow in 2028"
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [
+            "FS_NR_sensing",
+            "NR_sensing"
+          ],
+          "target_release": "Rel-19",
+          "working_groups": [
+            "RAN1",
+            "SA2"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "Ericsson introduces new Integrated Sensing and Communication (ISAC) System The system accurately detects and tracks moving objects such as drones over wide areas, including those not connected to the network Selected small-scale, sensing-only commercial pilots expected to begin in 2027. Wider scale sensing deployments expected to follow in 2028",
+      "date": "2026-11-02",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "d60034a4b1c3c8b888a6f034d4ee81dc",
+      "source": "RCR Wireless",
+      "title": "Building the 6G standard: Narrowing the path to Release 21",
+      "link": "https://rcrwireless.com/20261029/6g/building-the-6g-standard",
+      "score": 5,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "US",
+        "summary": "Analysis of the industry shift towards 3GPP Release 21, which serves as the foundational release for the 6G standard. The article highlights the definition of new 6G reference-device types and performance enhancements like higher uplink modulation specifically for Fixed Wireless Access (FWA).",
+        "overall_6g_importance": 9,
+        "6g_topics": [
+          "standardization",
+          "device ecosystem",
+          "spectrum & policy"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 3,
+          "standardization_influence": 5,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 3,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 4,
+          "EU": 4,
+          "China": 4,
+          "Japan": 4,
+          "Korea": 4,
+          "India": 3
+        },
+        "emerging_concepts": [
+          "6G reference-device types",
+          "Release 21 migration strategies",
+          "6G FWA optimization"
+        ],
+        "key_evidence": [
+          "3GPP Release 21 is identified as the timeline for initial 6G standards.",
+          "Definition of new reference-device types specific to 6G is underway.",
+          "Higher uplink modulation is being prioritized for fixed wireless access applications.",
+          "Migration paths from 5G-Advanced to 6G are becoming a central focus for vendors."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Release 21",
+          "working_groups": [
+            "RAN"
+          ]
+        },
+        "impact_score": 9
+      },
+      "source_region": "US",
+      "summary": "New 6G reference-device types, higher uplink modulation for fixed wireless access and open questions on migration as Release 21 takes shape What you should know: As discussed in our previous\u2026",
+      "date": "2026-10-29",
+      "category": "Industry Media",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "3799c3857f7f7fd4d6eb406d43b24211",
+      "source": "ArXiv CS Networking",
+      "title": "True 3D Holography: A Communication Service of Tomorrow and Its Requirements for a New Converged Cloud and Network Architecture on the Path to 6G",
+      "link": "https://arxiv.org/abs/2610.40306v1",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "This research paper explores the architectural requirements for delivering true 3D holographic communication as a primary 6G use case. It emphasizes the necessity of a converged cloud-network architecture and distributed computing, specifically focusing on the 'split computing' paradigm to handle the massive processing power required for immersive holographic services.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "cloud-edge integration",
+          "network automation",
+          "semantic communications"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 3,
+          "industrial_deployment": 1,
+          "spectrum_policy_signal": 1,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "long-term",
+        "world_power_impact": {
+          "US": 3,
+          "EU": 5,
+          "China": 3,
+          "Japan": 3,
+          "Korea": 4,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "True 3D Holography",
+          "Split Computing",
+          "Distributed Backbone Computing Infrastructure",
+          "Converged Cloud and Network Architecture",
+          "6G NeXt Project"
+        ],
+        "key_evidence": [
+          "Research project 6G NeXt identifies true 3D holography as a critical future use case requiring high processing power.",
+          "The paper argues that a high-speed distributed backbone computing infrastructure is inevitable for holographic communication.",
+          "The architecture proposes a tight integration between processing facilities and wireless networks to achieve low-latency immersive experiences.",
+          "Split computing is introduced as a method to distribute the computational load of holographic rendering across the network."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-21",
+          "working_groups": [
+            "SA2",
+            "RAN1",
+            "SA6"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "Research project 6G NeXt is considering true 3D holography as a use case, setting requirements on the communication as well as the computing infrastructure. In a future holographic communication service, clients are widely spread in the network and cooperatively interact with each other. Especially for holographic communication high processing power is required as well. This makes a high-speed distributed backbone computing infrastructure, which realizes the concept of split computing, inevitable. Furthermore, tight integration between processing facilities and wireless networks is required in order to provide an immersive user experience. This paper illustrates true 3D holographic communication and its requirements. Afterward, an appropriate solution approach is elaborated. Here, novel technological approaches are discussed based on a proposed overall communication and computing architecture.",
+      "date": "2026-10-29",
+      "category": "Academic Research",
+      "time_horizon": "long-term"
+    },
+    {
+      "article_id": "999ae24eaf6d3f02853a41f6752615d3",
+      "source": "ArXiv CS Networking",
+      "title": "6G Reasoning Agent Societies: Composition, Scaling, and Consistency-Time Laws",
+      "link": "https://arxiv.org/abs/2610.34357v2",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "Other",
+        "summary": "This research explores the mathematical foundations of 6G control planes governed by societies of LLM-based reasoning agents. It introduces the use of cellular sheaf theory to model agent interactions and establishes three fundamental laws\u2014Composition, Scaling, and Consistency-Time\u2014to quantify how hallucinations propagate and how topological constraints affect the latency and trust of autonomous network decision-making.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "semantic communications",
+          "security & trust fabrics",
+          "network automation",
+          "cloud-edge integration"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 2,
+          "industrial_deployment": 1,
+          "spectrum_policy_signal": 0,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "long-term",
+        "world_power_impact": {
+          "US": 4,
+          "EU": 3,
+          "China": 4,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "6G Reasoning Agent Societies",
+          "Cellular Sheaf Modeling",
+          "Cognitive Signal-to-Noise Ratio (SNR)",
+          "Consistency-Time Laws",
+          "Hidden Total Correlation Blind Spots"
+        ],
+        "key_evidence": [
+          "Hidden total correlation in agent societies masks up to 23% of joint divergence, leading to trust inflation.",
+          "Topology-induced signal cancellation overstates cognitive SNR by 1.14 dB, slowing valid consensus convergence.",
+          "Consistency time for agent reconciliation breaches 1s near-real-time budgets at n=13 agents on polynomial topologies.",
+          "Radius-3 local audits can bound consistency time to approximately 300 ms, staying within 6G latency requirements.",
+          "The timing error from omitted correlations is one-sided and capped by the worst-measured link."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-21",
+          "working_groups": [
+            "SA2",
+            "SA6",
+            "RAN3"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "Other",
+      "summary": "Emerging 6G control planes would compose Large Language Model (LLM) agents that exchange interpreted conclusions, so hallucinations can propagate even over error-free transport. Recent architectures audit each message locally against the sender's observation mask, but isolated audits miss collective behavior. Modeling the agent society as a cellular sheaf, we establish three laws valid on arbitrary topologies. First, the composition law: network-wide divergence exceeds the sum of per-agent audit scores by exactly their hidden total correlation. This blind spot masks up to 23% of joint divergence and, because the declared signal cancels in the cognitive signal-to-noise ratio (SNR), overstates it by $1.14$ dB purely through topology; the resulting trust inflation preserves valid consensus states but slows convergence. Second, the scaling law: reconciliation decouples across metric counters, so the worst-connected dimension sets the pace. Consistency time grows for a society size $n$ as $\u03a9(n^{2/d})$ on polynomial-growth topologies of degree $d$, and paths breach a $1$ s near-real-time budget at $n^\\ast=13$ agents, whereas expanders ($\u0398(1)$) and radius-3 local audits ($O(1)$, $\\approx300$ ms) stay bounded. Third, the consistency-time law: the timing error from omitted correlations is one-sided and capped by the worst-measured link. These laws, validated on simulated topologies and deployed LLM societies, give provable worst-case latency ceilings for near-real-time operation.",
+      "date": "2026-10-25",
+      "category": "Academic Research",
+      "time_horizon": "long-term"
+    },
+    {
+      "article_id": "8d924140a923bab7b11e57e2f5b42221",
+      "source": "Nokia",
+      "title": "Nokia Corporation Interim Report for Q3 2026",
+      "link": "https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "Nokia's Q3 2026 report signals a strategic pivot toward the 'AI supercycle,' emphasizing AI-native infrastructure and the commercialization of AI-RAN. The company highlights a milestone live AI-RAN call with NVIDIA and T-Mobile, positioning itself as a core provider for hyperconnected, distributed AI infrastructure, which is a foundational element of 6G (IMT-2030) architecture.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "network automation",
+          "cloud-edge integration",
+          "security & trust fabrics"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 3,
+          "standardization_influence": 4,
+          "industrial_deployment": 5,
+          "spectrum_policy_signal": 2,
+          "ecosystem_maturity": 4
+        },
+        "time_horizon": "near-term",
+        "world_power_impact": {
+          "US": 4,
+          "EU": 5,
+          "China": 2,
+          "Japan": 2,
+          "Korea": 2,
+          "India": 3
+        },
+        "emerging_concepts": [
+          "AI-native networks",
+          "AI-RAN platform",
+          "AI supercycle",
+          "Hyperconnected AI infrastructure",
+          "AI-optimized architecture"
+        ],
+        "key_evidence": [
+          "Completed the world\u2019s first AI-RAN call in a live operator network with T-Mobile and NVIDIA.",
+          "Group net sales to AI & Cloud customers grew 123% year-over-year.",
+          "Nokia is positioning its Optical and IP networks as the critical connectivity required for the EUR 13 billion Google AI investment in Finland.",
+          "AI-native networks are moving into the physical world, targeting performance needed for the AI infrastructure market.",
+          "Expected growth of 25% to 30% in combined Optical and IP Networks for 2027, driven by AI demand."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "",
+          "working_groups": []
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "Nokia Corporation Interim report 22 October 2026 at 08:00 EEST Nokia Corporation Interim Report for Q3 2026 Nokia delivers strong net sales and profit growth Q3 net sales grew 9% y-o-y on a constant currency basis (+10% reported). Network Infrastructure net sales grew 15% y-o-y on a constant currency basis, led by IP Networks growing 43% and Optical Networks 18%. Group net sales to AI & Cloud customers grew 123% and order intake 118%. Mobile Infrastructure net sales grew 5% y-o-y, in part due to acceleration of revenue from Q4 into Q3. The segment benefited from product mix, commercial discipline and continued execution of the cost reduction program. Q3 comparable gross margin was largely stable y-o-y at 44.6%. Reported gross margin declined 220bps to 42.2%. Q3 comparable operating margin increased 220bps y-o-y to 11.7% benefiting from revenue growth and operating efficiency. Reported operating margin declined 160bps to 3.8% due to accelerated restructuring and integration cost. Q3 comparable diluted EPS from continued operations of EUR 0.09; reported diluted EPS from continued operations of EUR 0.03. Nokia's full year financial outlook is unchanged. \"Team Nokia continues to deliver on our commitments as we execute against our strategy. In Q3, we grew net sales by 9% and improved comparable operating margin by 220 basis points. We continue to simplify our portfolio, and we are on track to complete the Infinera integration by the end of 2026, one year ahead of plan with EUR 200 million of net synergies. In AI & Cloud, net sales more than doubled year-over-year and we secured EUR 1.5 billion in new orders. Our strong order backlog also positions us for future growth. We expect our combined Optical and IP Networks businesses to grow between 25% and 30% in 2027. Nokia\u2019s strengths are uniquely suited to meet growing demands for AI infrastructure that is larger, more distributed and hyperconnected. We are investing where we can differentiate and co-innovate with hyperscalers. Our partnership with Google in support of their EUR 13 billion investment in Finland is an example of how our optical and IP networks provide the critical connectivity AI infrastructure requires. AI-native networks are moving into the physical world, and our AI-RAN platform is being developed to deliver the performance needed for this market. Together with T-Mobile and NVIDIA, we completed the world\u2019s first AI-RAN call in a live operator network in line with the commitment we announced last year. As we move towards commercial deployment the features and spectral efficiency delivered by our platform are uniquely differentiated in the market. Overall, growth is accelerating, operating leverage is becoming more visible and I\u2019m confident in the long-term shareholder value Team Nokia is creating.\" Justin Hotard , President and CEO This is a summary of the Nokia Corporation Interim Report for Q3 2026 published today. Nokia only publishes a summary of its financial reports in stock exchange releases. The summary focuses on Nokia Group's financial information as well as on Nokia's outlook. The detailed, segment-level discussion will be available in the complete financial report hosted at www.nokia.com/financials . Investors should not solely rely on summaries of Nokia's financial reports and should also review the complete reports with tables. FINANCIAL RESULTS EUR million (except for EPS in EUR) Q3'26 Q3'25 YoY change Q1-Q3'26 Q1-Q3'25 YoY change Reported results Net sales 5 154 4 700 10% 14 402 13 443 7% Gross margin % 42.2% 44.4% (220)bps 43.7% 43.5% 20bps Operating profit 196 252 (22)% 229 403 (43)% Operating margin % 3.8% 5.4% (160)bps 1.6% 3.0% (140)bps Profit from continuing operations 176 90 96% 307 150 105% Loss from discontinued operations (21) (10) (59) (34) Profit for the period 156 80 95% 248 116 114% EPS from continuing operations, diluted 0.03 0.01 200% 0.05 0.02 150% Net cash and interest-bearing financial investments 2 584 3 001 (14)% 2 584 3 001 (14)% Comparable results Net sales 5 154 4 705 10% 14 405 13 453 7% Constant currency and portfolio YoY change 9% 7% Gross margin % 44.6% 44.8% (20)bps 45.5% 44.4% 110bps Operating profit 605 448 35% 1 340 1 024 31% Operating margin % 11.7% 9.5% 220bps 9.3% 7.6% 170bps Profit from continuing operations 498 334 49% 1 223 760 61% EPS from continuing operations, diluted 0.09 0.06 50% 0.21 0.13 62% Segment results Network Infrastructure Mobile Infrastructure Portfolio Businesses EUR million Q3'26 Q3'25 Q3'26 Q3'25 Q3'26 Q3'25 Net sales 2 158 1 850 2 902 2 755 96 97 YoY change 17% 5% (1)% Constant currency YoY change 15% 5% (2)% Gross margin % 41.2% 42.7% 47.5% 47.3% 31.3% 18.6% Operating profit/(loss) 216 143 420 355 3 (4) Operating margin % 10.0% 7.7% 14.5% 12.9% 3.1% (4.1)% OUTLOOK Full Year 2026 Comparable operating profit (1),(2) EUR 2.1 billion to EUR 2.6 billion 1 Please refer to Alternative performance measures section in Nokia Corporation Interim Report for Q3 2026 for a full explanation of how this term is defined. 2 Outlook is based on a EUR:USD rate of 1.14 for the remainder of 2026. The outlook and the underlying outlook assumptions are forward-looking statements subject to a number of risks and uncertainties as described or referred to in the Risk Factors section later in this release. Along with Nokia's official outlook target provided above, Nokia provides the below assumptions that support the group level financial outlook for 2026. Full year 2026 Comment Q4 seasonality Nokia assumes a 20% to 24% q-o-q increase in net sales in Q4. Comparable operating profit: Nokia assumes a typically strong q-o-q increase in operating profit in Q4 to deliver full year operating profit above the mid-point of our comparable operating profit outlook. Network Infrastructure net sales growth (1) 12 - 14% This incorporates an updated assumption for combined Optical and IP Networks to grow somewhat above Nokia's prior 18-20% assumption in 2026. Comparable financial income and expenses Positive EUR 300 to 400 million (update) Strong income from Nokia's venture fund investments is leading to an increase in the outlook assumption for 2026. Comparable income tax rate ~26% (update) Nokia's effective tax rate remains sensitive to geographic mix. Cash outflows related to income taxes EUR 500 million Capital expenditures EUR 750 - 850 million (update) Reduced assumption partially due to some changes in real estate plans and the timing of some of the cash impact of manufacturing investments moving to 2027. Nokia's optical manufacturing expansion plans remain on-track, this only relates to timing of some cash payments. Free cash flow conversion from comparable operating profit 35% to 55% (update) Nokia is lowering its FCF conversion assumption due to investments the company is making in working capital during 2026 to secure supply and support the growth opportunity in 2027 along with accelerated restructuring. Nokia is now planning to invest an additional EUR 400 million in working capital this year. Restructuring and associated charges related to cost savings programs EUR 1 100 million (update) Nokia has increased the scale of some of its restructuring programs as it accelerates efforts to simplify the company's operations and location strategy and increase operating leverage in the business going forward. Restructuring and associated cash outflows EUR 800 - 900 million (update) Restructuring and related cash outflows relating to all Nokia restructuring programs. 1 Net sales growth assumption is on a constant currency and portfolio basis. SHAREHOLDER DISTRIBUTION Dividend Under the authorization by the Annual General Meeting held on 9 April 2026, the Board of Directors may resolve on the distribution of an aggregate maximum of EUR 0.14 per share to be paid in respect of financial year 2025. The authorization will be used to distribute dividend and/or assets from the reserve for invested unrestricted equity in four installments during the authorization period unless the Board decides otherwise for a justified reason. On 22 October 2026, the Board resolved to distribute a dividend of EUR 0.03 per share. The dividend record date is 27 October 2026 and the dividend will be paid on 5 November 2026. The actual dividend payment date outside Finland will be determined by the practices of the intermediary banks transferring the dividend payments. Following this announced distribution, the Board\u2019s remaining distribution authorization is a maximum of EUR 0.03 per share. RISK FACTORS Nokia and its businesses are exposed to a number of risks and uncertainties which include but are not limited to: Competitive intensity, which is expected to continue at a high level as some competitors seek to take share; Changes in customer network investments related to their ability to monetize the network or opportunities related to AI and data center growth; Our ability to ensure competitiveness of our product roadmaps and costs through additional R&D investments; Our ability to procure or manufacture certain components (e.g. semiconductors), the costs thereof and our ability to align our inventory levels and supplier commitments with customer demand Disturbance in the global supply chain; Impact of inflation, increased global macro-uncertainty, major currency fluctuations, changes in tariffs and higher interest rates; Potential economic impact and disruption of global pandemics; War or other geopolitical conflicts, disruptions and potential costs thereof; Other macroeconomic, industry and competitive developments; Timing and value of new, renewed and existing patent licensing agreements with licensees; Results in technology licensing; costs to protect and enforce our intellectual property rights; on-going litigation with respect to licensing and regulatory landscape for patent licensing; The outcomes of on-going and potential disputes and litigation; Our ability to execute, complete, successfully integrate and realize the expected benefits from transactions; Timing of completions and acceptances of certain projects; Our product and regional mix; Uncertainty in forecasting income tax expenses and cash outflows, over the long-term, as they are also subject to possible changes due to business mix, the timing of patent licensing cash flow and changes in tax legislation, including potential tax reforms in various countries and OECD initiatives; Our ability to utilize our Finnish deferred tax assets and their recognition on our balance sheet; Our ability to meet our sustainability and other ESG targets, including our targets relating to greenhouse gas emissions; as well the risk factors specified under Forward-looking statements of this release, and our 2025 annual report on Form 20-F published on 5 March 2026 under Operating and financial review and prospects-Risk factors. FORWARD-LOOKING STATEMENTS Certain statements herein that are not historical facts are forward-looking statements. These forward-looking statements reflect Nokia's current expectations and views of future developments and include statements regarding: A) expectations, plans, benefits or outlook related to our strategies, projects, programs, products, growth management, licenses, operational key performance indicators and decisions on market exits; B) expectations, plans or benefits related to future performance of our businesses (including the expected impact, timing and duration of geopolitical conflicts and the general or regional macroeconomic conditions on our businesses, our supply chain, the timing of market changes or turning points in demand and our customers\u2019 businesses) and any future dividends and other distributions of profit; C) expectations and targets regarding financial performance and results of operations, including market share, prices, net sales, income, margins, cash flows, cost savings, the timing of receivables, operating expenses, provisions, impairments, tariffs, taxes, currency exchange rates, hedging, investment funds, inflation, product cost reductions, competitiveness, value creation, revenue generation in any specific region, and licensing income and payments; D) our ability to execute, expectations, plans or benefits related to transactions, investments and changes in organizational structure and operating model; E) impact on revenue with respect to litigation/renewal discussions; and F) any statements preceded by or including \"anticipate\", \u201ccontinue\u201d, \u201cbelieve\u201d, \u201cenvisage\u201d, \u201cexpect\u201d, \u201caim\u201d, \u201cwill\u201d, \u201ctarget\u201d, \u201cmay\u201d, \u201cwould\u201d, \u201ccould\u201c, \"see\", \u201cplan\u201d, \u201censure\u201d or similar expressions. These forward-looking statements are subject to a number of risks and uncertainties, many of which are beyond our control, which could cause our actual results to differ materially from such statements. These statements are based on management\u2019s best assumptions and beliefs in light of the information currently available to them. These forward-looking statements are only predictions based upon our current expectations and views of future events and developments and are subject to risks and uncertainties that are difficult to predict because they relate to events and depend on circumstances that will occur in the future. Factors, including risks and uncertainties that could cause these differences, include those risks and uncertainties identified in the Risk Factors above. ANALYST WEBCAST Nokia's webcast will begin on 22 October 2026 at 3.00 p.m. Finnish time (EEST). The webcast will last approximately 60 minutes. The webcast will be a presentation followed by a Q&A session. Presentation slides will be available for download at www.nokia.com/financials . A link to the webcast will be available at www.nokia.com/financials . Media representatives may join the conference call via the link, where dial-in details are also available. FINANCIAL CALENDAR Nokia plans to publish its fourth quarter and full year 2026 results on 28 January 2027. About Nokia Nokia is a global leader in connectivity infrastructure, enabling the AI supercycle. We build networks that connect intelligence and deliver a comprehensive connectivity solution across fixed, mobile, IP, optical, core, and data center networks. With security by design, AI-driven innovation, and AI-optimized architecture, Nokia delivers trusted infrastructure that enables AI to scale and advances connectivity to secure a brighter world. Inquiries: Nokia Communications Phone: +358 10 448 4900 Email: press.services@nokia.com Maria Vaismaa, Vice President, Corporate Communications Nokia Investor Relations Phone: +358 931 580 507 Email: investor.relations@nokia.com Attachment 2026_Q3_Nokia_ Earnings_release_English",
+      "date": "2026-10-22",
+      "category": "Vendor & Carrier Trials",
+      "time_horizon": "near-term"
+    },
+    {
+      "article_id": "b62078a0fbcc29ee842e00eb6766c250",
+      "source": "SNS JU",
+      "title": "\u20ac22 million to turn Europe\u2019s 6G research into industrial innovation",
+      "link": "https://smart-networks.europa.eu/e22-million-to-turn-europes-6g-research-into-industrial-innovation/",
+      "score": 6,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "The European Smart Networks and Services Joint Undertaking (SNS JU) has allocated \u20ac22 million to five specific projects designed to transition 6G research into industrial-grade innovation, focusing on AI-native architectures, large-scale testing, and international collaboration.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "device ecosystem",
+          "standardization",
+          "network automation",
+          "cloud-edge integration"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 4,
+          "standardization_influence": 3,
+          "industrial_deployment": 5,
+          "spectrum_policy_signal": 2,
+          "ecosystem_maturity": 4
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 2,
+          "EU": 5,
+          "China": 2,
+          "Japan": 2,
+          "Korea": 2,
+          "India": 1
+        },
+        "emerging_concepts": [
+          "AI-native 6G",
+          "Large-scale experimentation testbeds",
+          "Research-to-Industrial innovation bridge",
+          "International 6G partnerships"
+        ],
+        "key_evidence": [
+          "\u20ac22 million investment for 6G industrial innovation",
+          "Selection of five targeted proposals at Techritory 2026",
+          "Focus on strengthening Europe's leadership in AI-native 6G",
+          "Integration of connected devices into the 6G ecosystem"
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-20",
+          "working_groups": []
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "Five selected proposals to strengthen Europe\u2019s leadership in AI-native 6G, large-scale experimentation, connected devices and international partnerships. Riga, 22 October 2026 \u2013 At Techritory 2026, the European Smart Networks and [\u2026] The post \u20ac22 million to turn Europe\u2019s 6G research into industrial innovation appeared first on SNS JU .",
+      "date": "2026-10-22",
+      "category": "Policy & Alliances",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "f1a8e150f7eaf457ced2b8ceb17a9a5d",
+      "source": "Nokia",
+      "title": "Nokia advances AI-RAN toward commercial deployment and physical AI, launches sovereign agentic AI platform for telco autonomy with NVIDIA",
+      "link": "https://www.nokia.com/newsroom/nokia-advances-ai-ran-toward-commercial-deployment-and-physical-ai-launches-sovereign-agentic-ai-platform-for-telco-autonomy-with-nvidia/",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "Nokia is collaborating with NVIDIA to transition telecommunications toward AI-native networks by integrating AI into radio processing (AI-RAN) and physical AI. The partnership introduces a sovereign agentic AI platform designed for cross-domain network autonomy, shifting from traditional RAN architectures to cloud-native, AI-driven environments that are foundational for 6G.",
+        "overall_6g_importance": 9,
+        "6g_topics": [
+          "AI-native RAN",
+          "network automation",
+          "cloud-edge integration",
+          "Open RAN"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 4,
+          "standardization_influence": 4,
+          "industrial_deployment": 5,
+          "spectrum_policy_signal": 2,
+          "ecosystem_maturity": 5
+        },
+        "time_horizon": "near-term",
+        "world_power_impact": {
+          "US": 5,
+          "EU": 5,
+          "China": 3,
+          "Japan": 2,
+          "Korea": 2,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "AI-RAN",
+          "Physical AI",
+          "Sovereign Agentic AI",
+          "Telco Autonomy",
+          "AI-native networks"
+        ],
+        "key_evidence": [
+          "Application of AI within L1 radio processing to enhance spectral efficiency.",
+          "Launch of a sovereign agentic AI platform for cross-domain network operations.",
+          "Collaboration with NVIDIA to provide AI-ready computing infrastructure for telcos.",
+          "Strategic shift toward intelligence generated close to the data source (edge AI).",
+          "Focus on bringing AI-native networks into commercial reality ahead of the 6G era."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [
+            "FS_NR_AI_ML_air"
+          ],
+          "target_release": "Rel-19",
+          "working_groups": [
+            "RAN1",
+            "RAN2",
+            "RAN3"
+          ]
+        },
+        "impact_score": 9
+      },
+      "source_region": "EU",
+      "summary": "Nokia today announced the next step in how it is bringing AI-native networks to commercial reality with NVIDIA, with new capabilities that apply AI within radio processing, support intelligence close to where data is generated and extend governed AI agents for cross-domain network operations.",
+      "date": "2026-10-21",
+      "category": "Vendor & Carrier Trials",
+      "time_horizon": "near-term"
+    },
+    {
+      "article_id": "944dc79273418258382a290d2b68edde",
+      "source": "SNS JU",
+      "title": "SUSTAIN-6G Webinar: (A methodology for) Defining 6G Sustainability Requirements from a Value/KVI Perspective",
+      "link": "https://smart-networks.europa.eu/sustain-6g-webinar-a-methodology-for-defining-6g-sustainability-requirements-from-a-value-kvi-perspective/",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "A webinar hosted by the SNS JU's SUSTAIN-6G project focused on a methodology for translating broad sustainability principles into measurable Key Value Indicators (KVIs) to influence the architectural and technical design of future 6G systems.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "sustainability",
+          "standardization",
+          "network automation",
+          "zero-energy devices"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 4,
+          "standardization_influence": 5,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 2,
+          "ecosystem_maturity": 3
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 3,
+          "EU": 5,
+          "China": 3,
+          "Japan": 4,
+          "Korea": 3,
+          "India": 3
+        },
+        "emerging_concepts": [
+          "Key Value Indicators (KVIs)",
+          "Value-driven design methodology",
+          "Sustainability-by-design",
+          "Measurable sustainability indicators"
+        ],
+        "key_evidence": [
+          "Translating sustainability principles into measurable indicators that influence 6G system design.",
+          "Webinar organized by SNS JU, the primary European body for 6G research coordination.",
+          "Focus on defining 6G Sustainability Requirements from a Value/KVI Perspective."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-21",
+          "working_groups": [
+            "SA1",
+            "SA2"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "How can sustainability principles be translated into measurable indicators that influence the design of future 6G systems? In this public webinar, which will be organised on Thursday 12 November 2026 [\u2026] The post SUSTAIN-6G Webinar: (A methodology for) Defining 6G Sustainability Requirements from a Value/KVI Perspective appeared first on SNS JU .",
+      "date": "2026-10-21",
+      "category": "Policy & Alliances",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "72b66d85e93e1bcad256f3984e4f0cee",
+      "source": "Nokia",
+      "title": "Nokia and SoftBank Corp. agree to conduct commercial AI-RAN field trial in Japan",
+      "link": "https://www.nokia.com/newsroom/nokia-and-softbank-corp-agree-to-conduct-commercial-ai-ran-field-trial-in-japan/",
+      "score": 6,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "Nokia and SoftBank have announced a 2027 commercial field trial in Japan to validate AI-RAN technology. Utilizing NVIDIA\u2019s accelerated computing platform and Nokia\u2019s anyRAN software, the trial aims to orchestrate AI and RAN workloads on a single platform, serving as a critical evolution path toward AI-native 6G architectures.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "network automation",
+          "cloud-edge integration",
+          "Open RAN"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 3,
+          "standardization_influence": 4,
+          "industrial_deployment": 5,
+          "spectrum_policy_signal": 1,
+          "ecosystem_maturity": 4
+        },
+        "time_horizon": "near-term",
+        "world_power_impact": {
+          "US": 4,
+          "EU": 4,
+          "China": 2,
+          "Japan": 5,
+          "Korea": 2,
+          "India": 1
+        },
+        "emerging_concepts": [
+          "AI-RAN",
+          "Agentic AI at the edge",
+          "Physical AI",
+          "AI-native 6G architecture",
+          "Workload orchestration (AI/RAN convergence)"
+        ],
+        "key_evidence": [
+          "Nokia and SoftBank to conduct commercial AI-RAN field trial in Japan in 2027.",
+          "The deployment uses Nokia\u2019s anyRAN software on SoftBank\u2019s AITRAS platform with NVIDIA Aerial RAN Computer (ARC).",
+          "The trial provides an evolution path toward AI-native 6G by running RAN workloads on cloud-native infrastructure alongside AI workloads.",
+          "Hardware includes NVIDIA Grace CPU, NVIDIA RTX PRO 4500 GPU, and NVIDIA ConnectX-8 networking.",
+          "Integration of Nokia MantaRay and AITRAS Orchestrator for coordinated AI and RAN resource management."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-20",
+          "working_groups": [
+            "RAN1",
+            "RAN3"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "Espoo, Finland \u2013 Nokia today announced an agreement with SoftBank Corp. to conduct a commercial AI-RAN field trial in Japan in 2027. The planned deployment will use Nokia\u2019s anyRAN software on SoftBank\u2019s AITRAS, its core platform for AI-RAN, with NVIDIA Aerial RAN Computer (ARC), in conjunction with the AITRAS Orchestrator. The companies plan to validate AI-RAN technology in a commercial network environment under commercial traffic conditions. The upcoming field trial will assess key AI-RAN capabilities in a live commercial network environment and represents an important step in SoftBank\u2019s efforts to commercialize AI-RAN. It will also advance Nokia\u2019s AI-RAN commercialization roadmap by moving the technology from laboratory development toward real-world deployment. The planned trial will combine Nokia\u2019s AI-native anyRAN Cloud RAN software on a SoftBank AITRAS platform with NVIDIA\u2019s ARC platform and the AITRAS Orchestrator. The accelerated computing platform incorporates an NVIDIA Grace CPU, NVIDIA RTX PRO 4500 GPU and NVIDIA ConnectX-8 networking, providing the computing and high-bandwidth, low-latency connectivity needed to run commercial RAN workloads on cloud-native infrastructure. The AITRAS Orchestrator will support the orchestration of AI and RAN workloads within the trial environment, while NVIDIA\u2019s programmable accelerated computing platform and NVIDIA CUDA ecosystem provide a software-defined foundation for continued AI-RAN innovation and an evolution path toward AI-native 6G. The trial will also demonstrate how Nokia's AI-native anyRAN software can operate within the SoftBank AITRAS platform architecture, highlighting deployment flexibility beyond traditional RAN implementations. As demand for generative, agentic and physical AI applications continues to grow, operators require networks that can efficiently support increasing data volumes while enabling new AI-driven services closer to the end user. By combining Nokia\u2019s AI-native RAN software with NVIDIA accelerated computing, AI-RAN brings radio and AI workloads onto a common platform, helping operators improve infrastructure utilization, accelerate innovation and unlock new revenue opportunities. The agreement builds on Nokia and SoftBank\u2019s ongoing collaboration in AI-RAN, supported by NVIDIA\u2019s accelerated computing node. The planned field trial will bring together Nokia\u2019s AI-native RAN software with SoftBank\u2019s AITRAS platform including the AITRAS Orchestrator to test AI-RAN under commercial traffic conditions. The collaboration will explore how AI and RAN workloads can be orchestrated on a common platform while preserving carrier-grade RAN operational requirements. Integration between Nokia MantaRay and the AITRAS Orchestrator will help enable coordinated management of AI and RAN resources, creating a foundation for future AI-native network architectures. The trial will contribute to the broader industry transition toward AI-native network architectures and explore how operators can introduce new capabilities faster while supporting emerging AI applications at the network edge. The planned trial will also explore AI-RAN\u2019s potential to support richer AI-driven experiences, lower-latency services and new applications powered by real-time intelligence. Future use cases could include physical AI, immersive digital experiences, robotics and autonomous systems that require close interaction between AI and connectivity.",
+      "date": "2026-10-20",
+      "category": "Vendor & Carrier Trials",
+      "time_horizon": "near-term"
+    },
+    {
+      "article_id": "870f11cf0d198f96be4b9aab83603cdc",
+      "source": "ArXiv CS Networking",
+      "title": "Toward Agentic AI for the 6G Physical Layer: From Algorithm Discovery to Verified Baseband Silicon",
+      "link": "https://arxiv.org/abs/2610.27797v1",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "This research introduces an agentic AI workflow for the 6G physical layer that automates the transition from AI-driven algorithm discovery to verified baseband silicon implementation. By utilizing LLM coding agents that interact directly with hardware constraints and measured platform facts, the system generates optimized vector assembly code for an OTFS (Orthogonal Time Frequency Space) detector portfolio. The workflow demonstrates that hardware-aware AI agents can discover implementation-specific efficiencies\u2014reducing cycle counts by 13.9%\u2014that general hardware-blind search objectives typically overlook.",
+        "overall_6g_importance": 9,
+        "6g_topics": [
+          "AI-native RAN",
+          "device ecosystem",
+          "Open RAN",
+          "cloud-edge integration"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 3,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 1,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 4,
+          "EU": 5,
+          "China": 4,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "Agentic PHY",
+          "Hardware-aware LLM agents",
+          "Automated Vector Assembly Optimization",
+          "OTFS (Orthogonal Time Frequency Space) Silicon Implementation",
+          "Closed-loop Hardware Verification Agents"
+        ],
+        "key_evidence": [
+          "LLM coding agent implements algorithms on a commercial baseband SoC and optimizes them to agent-written vector assembly.",
+          "Showcases an AI-discovered OTFS detector portfolio on the open 6G4All platform.",
+          "Yields a new detector that requires 13.9% fewer cycles than the port of the discovered detector while matching error rates.",
+          "The agent is guided by a knowledge base of measured platform facts and checked against evaluators it cannot edit.",
+          "Optimized kernels run cycle-exactly on silicon at 30-660 microseconds per frame."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [
+            "FS_NR_AI_ML_air"
+          ],
+          "target_release": "Rel-20",
+          "working_groups": [
+            "RAN1",
+            "RAN4"
+          ]
+        },
+        "impact_score": 9
+      },
+      "source_region": "EU",
+      "summary": "6G will be designed faster than it can be built: AI-driven search already proposes physical-layer algorithms at machine speed, while carrying a single one onto embedded baseband silicon remains specialist work. That silicon imposes hard memory and numeric limits, but also exposes cost structures a GPU lacks, and a design flow that never runs on the target sees neither. We present an agentic workflow in which an LLM coding agent implements algorithms on a commercial baseband SoC, optimizes them down to agent-written vector assembly, and validates them on silicon. The agent is guided by a knowledge base of measured platform facts, checked at every step against evaluators it is instructed never to edit, and metered per phase. We showcase the workflow on an AI-discovered orthogonal time frequency space (OTFS) detector portfolio on the open 6G4All platform. It yields twelve kernels that run cycle-exactly on silicon, their optimized versions at 18k-405k cycles (30-660 $\u03bc$s) per frame. It also yields a new detector shaped by the chip's measured costs that needs 13.9% fewer cycles than the port of the discovered detector while matching its error rate, with a measured edge our evaluation cannot statistically resolve, a structure that a hardware-blind search objective had no reason to find. What is not specific to OTFS is the workflow: an LLM agent exploring an implementation space under real hardware limits, with the cost of every choice measured rather than assumed.",
+      "date": "2026-10-20",
+      "category": "Academic Research",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "9ae0799c47d74493fcc44af1601333cc",
+      "source": "ArXiv CS Networking",
+      "title": "LLM-Guided Dual-Stage Latency Optimization for Closed-Loop 6G V2I Digital Twins",
+      "link": "https://arxiv.org/abs/2610.22848v1",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "Other",
+        "summary": "This research introduces a novel framework for optimizing 6G Vehicle-to-Infrastructure (V2I) Digital Twins (DT) by addressing dual-stage communication bottlenecks. It integrates Compressed Personalized Federated Learning (CPFL) for DT reconstruction with a Large-Language-Model (LLM)-guided Multi-Agent Reinforcement Learning (MARL) approach, termed SAGE-MAPPO. The LLM acts as a semantic planner to guide traffic splitting and power allocation, optimizing both DT parameter exchange and multi-service traffic delivery to minimize end-to-end latency in dynamic 6G environments.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "AI-native RAN",
+          "semantic communications",
+          "network automation",
+          "cloud-edge integration"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 3,
+          "industrial_deployment": 1,
+          "spectrum_policy_signal": 1,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 3,
+          "EU": 3,
+          "China": 4,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "LLM-guided MARL (SAGE-MAPPO)",
+          "Compressed Personalized Federated Learning (CPFL)",
+          "Closed-loop V2I Digital Twins",
+          "Semantic-Aware Guidance-Enhanced Multi-Agent Proximal Policy Optimization",
+          "Dual-stage E2E latency optimization"
+        ],
+        "key_evidence": [
+          "The framework utilizes an LLM as a training-time semantic planner to provide high-level traffic splitting and power allocation guidance.",
+          "Proposed CPFL-enabled V2I DT jointly predicts Path Loss and QoE-oriented Key Performance Indicators.",
+          "Stage I minimizes UL/DL latency for compressed backbone parameters; Stage II minimizes service-aware latency for traffic.",
+          "Simulation results show the framework significantly reduces E2E latency for both DT reconstruction and multi-service traffic delivery.",
+          "SAGE-MAPPO supports cross-stage policy reuse, accelerating convergence in dynamic 6G V2I scenarios."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [
+            "FS_NR_AI_ML_air",
+            "FS_V2X_6G"
+          ],
+          "target_release": "Rel-20",
+          "working_groups": [
+            "RAN1",
+            "RAN2",
+            "SA2"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "Other",
+      "summary": "Wireless Digital Twins are emerging as a key enabler for predictive network control in 6G Vehicle-to-Infrastructure (V2I) systems. However, closed-loop V2I DTs face two dual-stage communication bottlenecks arising from model parameter exchange for V2I DT reconstruction and multi-service V2I traffic delivery after each reconstruction. This paper proposes a closed-loop dual-stage End-to-End (E2E) latency optimization framework that integrates Compressed Personalized Federated Learning with a unified Large-Language-Model-guided Multi-Agent Reinforcement Learning approach. A CPFL-enabled decision-oriented V2I DT is first constructed by jointly predicting Path Loss (PL) and Quality-of-Experience (QoE)-oriented Key Performance Indicators (KPIs). Then the framework comprises two temporally coupled but latency-wise distinct optimization stages: Stage I minimizes the joint Uplink (UL) and Downlink (DL) E2E transmission latency of compressed shared backbone's parameters, and Stage II minimizes the service-aware E2E latency of multi-service V2I traffic. As the two stages share aligned agent roles and action space, we develop a unified Semantic-Aware Guidance-Enhanced Multi-Agent Proximal Policy Optimization framework, in which the LLM acts as a training-time semantic planner that provides high-level traffic splitting and power allocation guidance to reduce inefficient exploration, while the MARL agents execute feasible low-level actions. Simulation results demonstrate that the proposed framework enables efficient V2I DT reconstruction and significantly reduces both E2E latency for DT reconstruction and multi-service V2I traffic. The proposed SAGE-MAPPO supports cross-stage policy reuse by sequentially solving the two stages within each DT update cycle, which accelerates convergence relative to the existing baselines and facilitates timely DT updates in dynamic V2I scenarios.",
+      "date": "2026-10-16",
+      "category": "Academic Research",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "246c031e0e8ef46f185a85cff728581a",
+      "source": "SNS JU",
+      "title": "6G KVIs \u2013 SNS Projects Target Values and Survey Results 2026 \u2013 New SNS JU White Paper (October 2026)",
+      "link": "https://smart-networks.europa.eu/6g-kvis-sns-projects-target-values-and-survey-results-2026-new-sns-ju-white-paper-october-2026/",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "This white paper from the Smart Networks and Services Joint Undertaking (SNS JU) provides a comprehensive analysis of Key Value Indicators (KVIs) for 6G, outlining technical target values and survey results from European research projects as of late 2026. It bridges the gap between high-level societal goals and concrete technical requirements for the next generation of mobile networks.",
+        "overall_6g_importance": 9,
+        "6g_topics": [
+          "sustainability",
+          "security & trust fabrics",
+          "standardization",
+          "network automation",
+          "spectrum & policy",
+          "device ecosystem"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 4,
+          "industrial_deployment": 2,
+          "spectrum_policy_signal": 3,
+          "ecosystem_maturity": 3
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 3,
+          "EU": 5,
+          "China": 3,
+          "Japan": 3,
+          "Korea": 3,
+          "India": 2
+        },
+        "emerging_concepts": [
+          "Key Value Indicators (KVIs)",
+          "Value-driven 6G Architecture",
+          "Sustainability-centric Benchmarking",
+          "Societal Impact Metrics",
+          "6G Test and Measurement Frameworks"
+        ],
+        "key_evidence": [
+          "SNS JU projects have established specific target values for 6G performance and societal impact.",
+          "The 2026 white paper consolidates findings from Phase 1 and Phase 2 SNS JU projects.",
+          "Analysis includes survey results regarding the feasibility of proposed 6G KVIs.",
+          "The document focuses on the intersection of Test, Measurement, and 6G validation."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [
+            "FS_IMT2030_KPI",
+            "6G_KVI_Alignment"
+          ],
+          "target_release": "Rel-21",
+          "working_groups": [
+            "SA1",
+            "SA2",
+            "RAN1"
+          ]
+        },
+        "impact_score": 9
+      },
+      "source_region": "EU",
+      "summary": "6G KVIs \u2013 SNS Projects Target Values and Survey Results 2026 \u2013 New SNS JU White Paper (October 2026) The Smart Networks and Services Joint Undertaking (SNS JU) Test, Measurement, [\u2026] The post 6G KVIs \u2013 SNS Projects Target Values and Survey Results 2026 \u2013 New SNS JU White Paper (October 2026) appeared first on SNS JU .",
+      "date": "2026-10-13",
+      "category": "Policy & Alliances",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "6c30734939b01e578f5f5aa35564f023",
+      "source": "ArXiv CS Networking",
+      "title": "6G NeXt - Towards 6G Split Computing Network Applications: Use Cases and Architecture",
+      "link": "https://arxiv.org/abs/2610.08352v1",
+      "score": 3,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "EU",
+        "summary": "This article outlines the 6G NeXt research project's approach to split computing and distributed network architectures. It specifically addresses the extreme requirements of holographic communications and autonomous drone safety, proposing a tight integration between compute facilities and the wireless network to provide necessary QoS for 6G applications.",
+        "overall_6g_importance": 8,
+        "6g_topics": [
+          "cloud-edge integration",
+          "network automation",
+          "device ecosystem",
+          "standardization"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 5,
+          "standardization_influence": 3,
+          "industrial_deployment": 1,
+          "spectrum_policy_signal": 1,
+          "ecosystem_maturity": 2
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 2,
+          "EU": 5,
+          "China": 2,
+          "Japan": 2,
+          "Korea": 2,
+          "India": 1
+        },
+        "emerging_concepts": [
+          "Split Computing",
+          "6G NeXt Architecture",
+          "Holographic Communication Infrastructure",
+          "Distributed Backbone Computing",
+          "Compute-Network Convergence"
+        ],
+        "key_evidence": [
+          "The 6G NeXt project focuses on holographic communications and drone anti-collision systems as primary 6G use cases.",
+          "The architecture requires a high-speed distributed backbone to support split-computing workloads.",
+          "Processing power needs for holographic data necessitate a shift from edge-only to distributed backbone computing.",
+          "The study emphasizes a tight integration between processing facilities and wireless networks for QoS guarantees."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Rel-21",
+          "working_groups": [
+            "SA2",
+            "SA6",
+            "RAN3"
+          ]
+        },
+        "impact_score": 8
+      },
+      "source_region": "EU",
+      "summary": "The definition of the sixth generation mobile communication is in the full swing. Mobile communication aims for the convergence of physical, human and digital world. Research project 6G NeXt is considering two demanding use cases, holographic communications and drones anti-collision system, which set heterogeneous requirements on the communication as well as the computing infrastructure. In both use cases, the clients are widely spread in the network and are cooperatively interacting with each other. Especially for holographic communication, also high processing power is required. This makes a high-speed distributed backbone computing infrastructure, which realises the concept of split-computing, inevitable. Furthermore, tight integration between processing facilities and wireless network is required in order to provide adequate quality of service to the users. This paper illustrates the use case scenarios and their requirements. Afterwards, an appropriate solution approach to realise those is elaborated. Here, the novel technological approaches are discussed based on the developed overall communication and computing architecture.",
+      "date": "2026-10-06",
+      "category": "Academic Research",
+      "time_horizon": "mid-term"
+    },
+    {
+      "article_id": "c20a0d7270f1559fedc539f0ba037cb5",
+      "source": "ArXiv CS Networking",
+      "title": "6G as It Is Actually Being Built: Insights from Early 3GPP Standardization",
+      "link": "https://arxiv.org/abs/2610.05694v1",
+      "score": 5,
+      "ai_insights": {
+        "is_6g_relevant": true,
+        "source_region": "Other",
+        "summary": "An analysis of 3GPP's early 6G standardization trajectory, detailing the transition from Release 20 study items to Release 21 normative specifications. The article highlights architectural shifts where AI, sensing, and non-terrestrial access become fundamental primitives rather than peripheral features, emphasizing industrial deployability and multi-vendor testability.",
+        "overall_6g_importance": 9,
+        "6g_topics": [
+          "AI-native RAN",
+          "ISAC",
+          "NTN",
+          "standardization",
+          "spectrum & policy",
+          "network automation",
+          "cloud-edge integration"
+        ],
+        "impact_dimensions": {
+          "research_intensity": 4,
+          "standardization_influence": 5,
+          "industrial_deployment": 4,
+          "spectrum_policy_signal": 4,
+          "ecosystem_maturity": 3
+        },
+        "time_horizon": "mid-term",
+        "world_power_impact": {
+          "US": 5,
+          "EU": 5,
+          "China": 5,
+          "Japan": 5,
+          "Korea": 5,
+          "India": 4
+        },
+        "emerging_concepts": [
+          "AI as a primitive spanning every stage",
+          "NTN as a substrate rather than an overlay",
+          "Connectivity/Computing/Sensing triangular objective",
+          "AI workflow standardization vs model standardization",
+          "Deployability and site reuse over waveform innovation"
+        ],
+        "key_evidence": [
+          "Release-20 study phase is underway across RAN, SA, and CT TSGs as of June 2026.",
+          "The timeline for first normative 6G specifications has been set for Release 21.",
+          "Non-terrestrial access has officially crossed from an optional overlay to a core network substrate.",
+          "Spectrum access and site reuse are identified as tighter constraints for 6G than physical layer/waveform changes.",
+          "Testability across vendors is a decisive criterion for the survival of proposed 6G techniques in committee."
+        ],
+        "standardization_context": {
+          "tdoc_refs": [],
+          "work_items": [],
+          "target_release": "Release 21",
+          "working_groups": [
+            "RAN",
+            "SA",
+            "CT"
+          ]
+        },
+        "impact_score": 9
+      },
+      "source_region": "Other",
+      "summary": "As mobile communications cross the threshold from 5G to 6G, the 3GPP has entered a decisive phase. Following the Technical Specification Group (TSG) plenary meetings of June 2026 and the associated 6G workshop in Singapore, the Release-20 study phase is now well underway across all three TSGs: Radio Access Network (RAN), Service and System Aspects (SA), and Core Network and Terminals (CT). Concurrently, the timeline for the first normative 6G specifications in Release 21 has been established. Rather than offering another technology vision, or a chronological account of committee progress, this article asks what the first body of agreed 6G material tells us. We review service requirements, system architecture, the emerging radio interface, native AI, ISAC, non-terrestrial networks (NTN), and core-network protocols, tracing how each moves from study item toward specification. Read across the three TSGs, this material also supports seven cross-cutting lessons: AI has moved from a feature to a primitive spanning every stage, non-terrestrial access has crossed from overlay to substrate, and connectivity is now one objective among three alongside computing and sensing; the industry favors deployability over redesign, with spectrum access and site reuse, rather than waveform innovation, appearing to be the tighter constraint; and standardization targets AI workflows rather than AI models, with testability across vendors recurring as a decisive criterion for which techniques survive. Because the material spans very different stages of maturity, every item cited is tagged with its status at a single snapshot date (approved, draft, individually proposed, or vendor-demonstrated), and the lessons are offered as the authors' synthesis rather than as 3GPP positions. We close with the road toward trials and commercial launch around 2030, and with the open questions these lessons help prioritize.",
+      "date": "2026-10-05",
+      "category": "Academic Research",
+      "time_horizon": "mid-term"
     }
   ],
   "standardization_snapshots": [
@@ -1493,6 +3037,156 @@
           }
         }
       }
+    },
+    {
+      "date": "2026-11-12",
+      "data": {
+        "release_21_progress": {
+          "total_work_items": 45,
+          "completed": 15,
+          "in_progress": 25,
+          "postponed": 5,
+          "progress_percentage": 33.3,
+          "last_updated": "2026-11-12",
+          "data_source": "sample",
+          "work_items_by_group": {
+            "RAN1": {
+              "total": 12,
+              "completed": 4,
+              "in_progress": 7,
+              "postponed": 1,
+              "progress": 33.3
+            },
+            "RAN2": {
+              "total": 8,
+              "completed": 3,
+              "in_progress": 4,
+              "postponed": 1,
+              "progress": 37.5
+            },
+            "SA2": {
+              "total": 10,
+              "completed": 5,
+              "in_progress": 4,
+              "postponed": 1,
+              "progress": 50.0
+            },
+            "SA6": {
+              "total": 8,
+              "completed": 2,
+              "in_progress": 5,
+              "postponed": 1,
+              "progress": 25.0
+            },
+            "RAN3": {
+              "total": 7,
+              "completed": 1,
+              "in_progress": 5,
+              "postponed": 1,
+              "progress": 14.3
+            }
+          }
+        },
+        "recent_meetings": [
+          {
+            "meeting_id": "TSGR1_128",
+            "working_group": "RAN1",
+            "date": "2026-11-12",
+            "location": "3GPP",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGR1_128b",
+            "working_group": "RAN1",
+            "date": "2026-11-12",
+            "location": "3GPP",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGR1_127",
+            "working_group": "RAN1",
+            "date": "2026-11-12",
+            "location": "3GPP",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGS2_179_Incheon_2027-02",
+            "working_group": "SA2",
+            "date": "2026-11-12",
+            "location": "Incheon 2027-02",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGS2_178-AH-e_Electronic_2027-01",
+            "working_group": "SA2",
+            "date": "2026-11-12",
+            "location": "Electronic 2027-01",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGS2_178_Calgary_2026-11",
+            "working_group": "SA2",
+            "date": "2026-11-12",
+            "location": "Calgary 2026-11",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          }
+        ],
+        "work_items_by_group": {
+          "RAN1": {
+            "total": 12,
+            "completed": 4,
+            "in_progress": 7,
+            "postponed": 1,
+            "progress": 33.3
+          },
+          "RAN2": {
+            "total": 8,
+            "completed": 3,
+            "in_progress": 4,
+            "postponed": 1,
+            "progress": 37.5
+          },
+          "SA2": {
+            "total": 10,
+            "completed": 5,
+            "in_progress": 4,
+            "postponed": 1,
+            "progress": 50.0
+          },
+          "SA6": {
+            "total": 8,
+            "completed": 2,
+            "in_progress": 5,
+            "postponed": 1,
+            "progress": 25.0
+          },
+          "RAN3": {
+            "total": 7,
+            "completed": 1,
+            "in_progress": 5,
+            "postponed": 1,
+            "progress": 14.3
+          }
+        }
+      }
     }
   ],
   "matrix_snapshots": [
@@ -1962,6 +3656,59 @@
           "Japan": 40,
           "Korea": 80,
           "India": 24
+        },
+        "India": {
+          "US": 12,
+          "EU": 6,
+          "China": 6,
+          "Japan": 6,
+          "Korea": 6,
+          "India": 30
+        }
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "matrix": {
+        "US": {
+          "US": 1432,
+          "EU": 912,
+          "China": 914,
+          "Japan": 791,
+          "Korea": 795,
+          "India": 569
+        },
+        "EU": {
+          "US": 1627,
+          "EU": 2977,
+          "China": 1374,
+          "Japan": 1283,
+          "Korea": 1248,
+          "India": 972
+        },
+        "China": {
+          "US": 134,
+          "EU": 104,
+          "China": 214,
+          "Japan": 104,
+          "Korea": 118,
+          "India": 67
+        },
+        "Japan": {
+          "US": 54,
+          "EU": 38,
+          "China": 61,
+          "Japan": 115,
+          "Korea": 61,
+          "India": 31
+        },
+        "Korea": {
+          "US": 44,
+          "EU": 44,
+          "China": 64,
+          "Japan": 48,
+          "Korea": 100,
+          "India": 28
         },
         "India": {
           "US": 12,

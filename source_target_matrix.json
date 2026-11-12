@@ -1,43 +1,43 @@
 {
   "US": {
-    "US": 1284,
-    "EU": 826,
-    "China": 813,
-    "Japan": 719,
-    "Korea": 723,
-    "India": 519
+    "US": 1432,
+    "EU": 912,
+    "China": 914,
+    "Japan": 791,
+    "Korea": 795,
+    "India": 569
   },
   "EU": {
-    "US": 1413,
-    "EU": 2582,
-    "China": 1143,
-    "Japan": 1118,
-    "Korea": 1076,
-    "India": 852
+    "US": 1627,
+    "EU": 2977,
+    "China": 1374,
+    "Japan": 1283,
+    "Korea": 1248,
+    "India": 972
   },
   "China": {
-    "US": 122,
-    "EU": 92,
-    "China": 190,
-    "Japan": 92,
-    "Korea": 106,
-    "India": 61
+    "US": 134,
+    "EU": 104,
+    "China": 214,
+    "Japan": 104,
+    "Korea": 118,
+    "India": 67
   },
   "Japan": {
-    "US": 30,
-    "EU": 30,
-    "China": 45,
-    "Japan": 75,
-    "Korea": 45,
-    "India": 23
+    "US": 54,
+    "EU": 38,
+    "China": 61,
+    "Japan": 115,
+    "Korea": 61,
+    "India": 31
   },
   "Korea": {
-    "US": 40,
-    "EU": 40,
-    "China": 56,
-    "Japan": 40,
-    "Korea": 80,
-    "India": 24
+    "US": 44,
+    "EU": 44,
+    "China": 64,
+    "Japan": 48,
+    "Korea": 100,
+    "India": 28
   },
   "India": {
     "US": 12,
