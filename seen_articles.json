@@ -548,5 +548,140 @@
     "url": "https://www.lightreading.com/business-transformation/eurobites-vmo2-planning-mass-layoffs-reports",
     "title": "Eurobites: VMO2 planning mass layoffs \u2013 reports",
     "processed_date": "2026-11-03"
+  },
+  "64bf48a472cca690d17f1619b8e1caa4": {
+    "url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-partner-to-transform-ai-native-autonomous-networks",
+    "title": "Verizon and Ericsson partner to transform AI-native Autonomous Networks",
+    "processed_date": "2026-11-12"
+  },
+  "527801bdbf7c4c4ba84fe902683e6e8c": {
+    "url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-brings-drone-detection-capabilities-to-mobile-networks",
+    "title": "Ericsson brings drone detection capabilities to mobile networks",
+    "processed_date": "2026-11-12"
+  },
+  "c80046d83e4015c5d8b698929458131e": {
+    "url": "https://www.nokia.com/newsroom/nokia-strengthens-partnership-with-aalto-university-with-15-million-donation-and-expanded-rd-collaboration-for-future-technology-research-and-talent/",
+    "title": "Nokia strengthens partnership with Aalto University with \u20ac1.5 million donation and expanded R&D collaboration for future technology research and talent",
+    "processed_date": "2026-11-12"
+  },
+  "b34b5e464a3a8d52c044a3b505623132": {
+    "url": "https://www.nokia.com/newsroom/one-new-zealand-expands-nokia-partnership-to-accelerate-its-autonomous-networks-transformation/",
+    "title": "One New Zealand expands Nokia partnership to accelerate its autonomous networks transformation",
+    "processed_date": "2026-11-12"
+  },
+  "10946373fa33c4c6e17d117c260e288d": {
+    "url": "https://www.nokia.com/newsroom/nokia-global-network-traffic-report-forecasts-ai-will-drive-nearly-half-of-global-traffic-in-2035/",
+    "title": "Nokia Global Network Traffic Report forecasts AI will drive nearly half of global traffic in 2035",
+    "processed_date": "2026-11-12"
+  },
+  "4cb1147ad16c01126955a181ee4d8aa0": {
+    "url": "https://arxiv.org/abs/2611.14121v1",
+    "title": "Criticality-Aware RAN Function Placement for Robust 6G Networks",
+    "processed_date": "2026-11-12"
+  },
+  "0860cf40d4150f1f237f6b470ccfe6cd": {
+    "url": "https://arxiv.org/abs/2611.12391v1",
+    "title": "Semantic-Aware Communications in Industrial IoT:What Can Be Tested Today, and What Is Missing?",
+    "processed_date": "2026-11-12"
+  },
+  "f2948763260aad71301387165512d90f": {
+    "url": "https://arxiv.org/abs/2611.11218v1",
+    "title": "Edge Computing for Computer Vision in IoT: Feasibility and Directions",
+    "processed_date": "2026-11-12"
+  },
+  "b53558af09205acd53c13cdecc41caa3": {
+    "url": "https://arxiv.org/abs/2611.08987v1",
+    "title": "VLA Handover: Failure-Prediction-Based Switching from On-Robot to Server VLA Models",
+    "processed_date": "2026-11-12"
+  },
+  "f1f97b7ac66ab6228d1e2b12c6aeaec4": {
+    "url": "https://arxiv.org/abs/2611.08949v1",
+    "title": "Age of Information for Power-Saving Devices with DRX Mechanism",
+    "processed_date": "2026-11-12"
+  },
+  "7da56f16d7beb04616ae6b56f653ec1e": {
+    "url": "https://arxiv.org/abs/2611.08739v1",
+    "title": "Stochastic AI Model Placement for AI-and-RAN Coexistence in 6G Networks",
+    "processed_date": "2026-11-12"
+  },
+  "7878950814f53eb8095e7071f2edb8bc": {
+    "url": "https://arxiv.org/abs/2611.07250v1",
+    "title": "Characterizing AI Service Traffic for 6G: An Open Testbed and Initial Results from 3GPP SA4",
+    "processed_date": "2026-11-12"
+  },
+  "db69399af9dc48d026607e98badd152d": {
+    "url": "https://arxiv.org/abs/2611.05550v1",
+    "title": "Energy-efficient End-to-End Communication System with Spiking Neural Networks",
+    "processed_date": "2026-11-12"
+  },
+  "5fa5c206925dfaf34c62651ef4198fae": {
+    "url": "https://smart-networks.europa.eu/6g-disac-final-workshop-6g-for-distributed-intelligent-sensing-and-communication-technology-transfer-workshop/",
+    "title": "6G-DISAC Final Workshop: 6G for Distributed Intelligent Sensing and Communication \u2013 Technology Transfer Workshop",
+    "processed_date": "2026-11-12"
+  },
+  "0b2cea87d0d4c46a65328faa84255e37": {
+    "url": "https://smart-networks.europa.eu/europes-6g-future-sns-ju-projects-in-action/",
+    "title": "Europe\u2019s 6G Future: SNS JU Projects in Action",
+    "processed_date": "2026-11-12"
+  },
+  "ca30bfadce35d0e23c33ca5e35cb8c4b": {
+    "url": "https://smart-networks.europa.eu/firsttp6g-and-6g-reference-joint-seminar-complementary-microelectronics-hardware-concepts-outstanding-results-of-the-firstto6g-and-6g-reference-joint-efforts/",
+    "title": "FirstTo6G and 6G-REFERENCE joint seminar: Complementary microelectronics hardware concepts: Outstanding results of the FirstTo6G and 6G-REFERENCE joint efforts",
+    "processed_date": "2026-11-12"
+  },
+  "b8973b2a17fc1377c1139f579e99e0a1": {
+    "url": "https://smart-networks.europa.eu/sns-projects-prospero-paises-6g-and-amazing-6g-launch-a-call-for-posters-for-the-3rd-winter-school-on-ai-for-6g-communications/",
+    "title": "SNS projects PROSPERO, PAISES-6G, and AMAZING-6G launch a Call for Posters for the 3rd Winter School on AI for 6G Communications \u2013",
+    "processed_date": "2026-11-12"
+  },
+  "f9f1f6ef59d55cdfe8f04427ef0bd9d0": {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKME05OGoxejNoMTh5QS1lMHFSN3ZzczNZY09zR0xTbEVtQjlRc3RCZ2Z4QXdXb3FYWW13S2I2ZG5MU1hCcFo0eFlwY29CTThPX19pMGZZN0hmRjJwdjdXc1M3WQ?oc=5",
+    "title": "Qatar\u2019s 6G trials hit 12.23 Gbps, partly on temporary spectrum - Tbreak UAE",
+    "processed_date": "2026-11-12"
+  },
+  "df81a898b2e6e0ba22d08831e63506b1": {
+    "url": "https://rcrwireless.com/20261111/podcast/5g-fixed-wireless-6g-the-future-of-global-connectivity-with-juho-sarvikas-of-inseego",
+    "title": "5G, Fixed Wireless & 6G: The Future of Global Connectivity with Juho Sarvikas of Inseego",
+    "processed_date": "2026-11-12"
+  },
+  "65652924c726943b0c90f987b2119c66": {
+    "url": "https://rcrwireless.com/20261109/5g/sk-telecom-5g-sa",
+    "title": "SK Telecom targets December launch for 5G SA as mobile business recovers",
+    "processed_date": "2026-11-12"
+  },
+  "6b2682c9d415b01b766fb3394630ef01": {
+    "url": "https://www.mobileworldlive.com/rakuten/verizon-t-mobile-vodafone-nvidia-the-5g-roadmap-unwrapped-live-and-free/",
+    "title": "Verizon, T-Mobile US, Vodafone, Nvidia: The 5G Evolution \u2013 Unwrapped, live and free",
+    "processed_date": "2026-11-12"
+  },
+  "62940aa270a4a419a12b401722bb502b": {
+    "url": "https://www.mobileworldlive.com/bt/bt-reluctant-to-launch-starlink-d2d-amid-ukraine-noise/",
+    "title": "BT reluctant to launch Starlink D2D amid Ukraine noise",
+    "processed_date": "2026-11-12"
+  },
+  "277e1078dcab7123c46de529e5140281": {
+    "url": "https://www.lightreading.com/6g/verizon-cto-assesses-7ghz-band-for-6g-after-first-call-in-the-field",
+    "title": "Verizon CTO assesses 7GHz band for 6G after first call in the field",
+    "processed_date": "2026-11-12"
+  },
+  "049ed894f799d0611652f9bec3cd24c2": {
+    "url": "https://www.lightreading.com/satellite/ast-spacemobile-d2d-satellite-launch-target-slips-again",
+    "title": "AST SpaceMobile D2D satellite launch target slips again",
+    "processed_date": "2026-11-12"
+  },
+  "7173095658d35187201189e0739aad4d": {
+    "url": "https://www.lightreading.com/satellite/rakuten-and-ast-form-d2d-joint-venture-in-japan",
+    "title": "Rakuten and AST form D2D joint venture in Japan",
+    "processed_date": "2026-11-12"
+  },
+  "56690f1999202c92440175162af4617b": {
+    "url": "https://www.lightreading.com/5g/ericsson-moves-mmwave-radio-production-from-us-to-estonia",
+    "title": "Ericsson moves mmWave radio production from US to Estonia",
+    "processed_date": "2026-11-12"
+  },
+  "7de761e0b7989bf8d5287ff89ef2fd1b": {
+    "url": "https://www.lightreading.com/operations/eurobites-bt-confirms-outlook-after-steady-h1-plays-patriot-card",
+    "title": "Eurobites: BT confirms outlook after steady H1, plays patriot card",
+    "processed_date": "2026-11-12"
   }
 }
