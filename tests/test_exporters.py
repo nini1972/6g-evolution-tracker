@@ -260,3 +260,62 @@ def test_update_historical_intelligence_preserves_existing_articles(tmp_path):
     data = json.loads(Path(out).read_text())
     assert len(data["articles"]) == 1
     assert data["articles"][0]["title"] == "existing"
+
+
+def test_v2_technology_readiness_and_roadmap_and_watchlist():
+    from pipeline.exporters import (
+        build_horizon_roadmap,
+        build_technology_readiness,
+        build_wrc27_watchlist,
+    )
+    from config.feeds import classify_source_category
+
+    assert classify_source_category("Nokia") == "Vendor & Carrier Trials"
+    assert classify_source_category("ArXiv CS Networking") == "Academic Research"
+    assert classify_source_category("ITU & WRC-27") == "Policy & Alliances"
+
+    sample_articles = [
+        {
+            "article_id": "a1",
+            "source": "Nokia",
+            "title": "Commercial AI-RAN trial in 7 GHz FR3 spectrum for WRC-27",
+            "link": "https://example.com/1",
+            "date": "2026-11-01",
+            "ai_insights": {
+                "is_6g_relevant": True,
+                "source_region": "EU",
+                "summary": "Live FR3 field trial.",
+                "overall_6g_importance": 9,
+                "6g_topics": ["AI-native RAN", "spectrum & policy"],
+                "impact_dimensions": {
+                    "research_intensity": 3,
+                    "standardization_influence": 4,
+                    "industrial_deployment": 5,
+                    "spectrum_policy_signal": 4,
+                    "ecosystem_maturity": 4,
+                },
+                "time_horizon": "near-term",
+                "standardization_context": {
+                    "working_groups": ["RAN1", "SA2"],
+                    "target_release": "Release 21",
+                    "tdoc_refs": ["R1-260001"],
+                    "work_items": ["RP-260100"],
+                },
+            },
+        }
+    ]
+
+    readiness = build_technology_readiness(sample_articles)
+    assert len(readiness) == 2
+    ai_ran = next(r for r in readiness if r["technology"] == "AI-Native RAN")
+    assert ai_ran["quadrant"] == "Commercial Frontrunner"
+    assert ai_ran["avg_deployment"] == 5.0
+
+    roadmap = build_horizon_roadmap(sample_articles)
+    assert roadmap["near-term"]["article_count"] == 1
+    assert roadmap["near-term"]["milestones"][0]["article_id"] == "a1"
+
+    watchlist = build_wrc27_watchlist(sample_articles)
+    assert watchlist["target_releases"] == [{"release": "Rel-21", "count": 1}]
+    assert len(watchlist["spectrum_signals"]) == 1
+    assert watchlist["tdoc_refs"] == ["R1-260001"]

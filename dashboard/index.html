@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>6G Evolution Tracker | Dashboard</title>
+    <title>6G Sentinel v2 | Strategic IMT-2030 Intelligence Platform</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
 </head>
 
@@ -18,42 +18,105 @@
         <header>
             <div class="logo">
                 <span class="pulse"></span>
-                <h1>6G Sentinel</h1>
+                <h1>6G Sentinel <span class="version-pill">v2</span></h1>
             </div>
-            <div class="status-badge" id="last-update">
-                Last Update: Loading...
+            <div class="header-actions">
+                <div class="scope-toggle" role="group" aria-label="Dataset Scope">
+                    <button type="button" id="scope-archive" class="scope-btn active" title="Explore full 90-day rolling intelligence window">90-Day Archive</button>
+                    <button type="button" id="scope-latest" class="scope-btn" title="Show only the latest sweep">Latest Sweep</button>
+                </div>
+                <div class="status-badge" id="last-update">
+                    Last Update: Loading...
+                </div>
             </div>
         </header>
 
         <main>
             <section class="hero">
-                <h2>6G Evolution Intelligence</h2>
-                <p>Tracking the path towards IMT-2030 with AI-powered insights.</p>
-                <div class="controls">
-                    <input type="text" id="search" placeholder="Search insights...">
-                    <select id="source-filter">
-                        <option value="all">All Sources</option>
-                    </select>
+                <h2>6G Strategic Intelligence</h2>
+                <p>Tracking technology readiness, WRC-27 spectrum policy, 3GPP Release 21, and commercial field trials toward IMT-2030.</p>
+                <div id="kpi-ribbon" class="kpi-ribbon">
+                    <div class="kpi-card">
+                        <span class="kpi-label">Tracked Signals</span>
+                        <strong class="kpi-value" id="kpi-signals">--</strong>
+                    </div>
+                    <div class="kpi-card">
+                        <span class="kpi-label">Commercial Frontrunner</span>
+                        <strong class="kpi-value" id="kpi-frontrunner">--</strong>
+                    </div>
+                    <div class="kpi-card">
+                        <span class="kpi-label">Leading Region</span>
+                        <strong class="kpi-value" id="kpi-leader">--</strong>
+                    </div>
+                    <div class="kpi-card">
+                        <span class="kpi-label">3GPP Rel-21 Progress</span>
+                        <strong class="kpi-value" id="kpi-rel21">--</strong>
+                    </div>
                 </div>
             </section>
 
             <section id="briefing-panel" class="briefing-panel" style="display:none;">
-                <h2>🧭 Executive Intelligence Briefing</h2>
+                <div class="panel-header-row">
+                    <div>
+                        <h2>🧭 Executive Intelligence Briefing</h2>
+                        <p class="briefing-subtitle">AI-synthesized strategic overview across vendor trials, standards, and geopolitics.</p>
+                    </div>
+                    <button type="button" id="export-report-btn" class="action-btn">
+                        📥 Export Report (.md)
+                    </button>
+                </div>
                 <div id="briefing-content" class="briefing-content"></div>
+            </section>
+
+            <section id="readiness-panel" class="readiness-panel">
+                <h2>🚀 6G Technology Readiness &amp; IMT-2030 Roadmap</h2>
+                <p class="panel-subtitle">Mapping 6G domains from academic R&amp;D (Research Intensity) to operator field trials (Commercial Deployment). Click any technology card to filter articles.</p>
+
+                <div class="readiness-grid-layout">
+                    <div class="chart-container readiness-chart-box">
+                        <h3>🔬 Lab-to-Commercial Maturity Matrix (Bubble Size = Signal Volume)</h3>
+                        <div class="canvas-holder">
+                            <canvas id="chart-readiness-matrix"></canvas>
+                        </div>
+                    </div>
+                    <div id="readiness-cards" class="readiness-cards">
+                        <div class="loading-state">
+                            <div class="loader"></div>
+                            <p>Computing technology readiness...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">🗓️ Strategic Path to IMT-2030 (Time Horizons)</h3>
+                <div id="horizon-roadmap" class="horizon-roadmap">
+                    <div class="loading-state">
+                        <div class="loader"></div>
+                        <p>Building IMT-2030 roadmap...</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="watchlist-panel" class="watchlist-panel">
+                <h2>📡 WRC-27 Spectrum &amp; 3GPP Release-21 Watchlist</h2>
+                <p class="panel-subtitle">Tracking spectrum allocation signals (FR3 / 6–7 GHz, sub-THz, Direct-to-Device NTN) and 3GPP Working Group momentum.</p>
+                <div id="watchlist-content" class="watchlist-content">
+                    <div class="loading-state">
+                        <div class="loader"></div>
+                        <p>Loading spectrum &amp; WG watchlist...</p>
+                    </div>
+                </div>
             </section>
 
             <section id="momentum-panel" class="momentum-panel">
                 <h2>📈 6G Regional Momentum</h2>
                 <p class="momentum-subtitle">Quarterly AI‑derived momentum across world regions.</p>
                 <div id="momentum-content" class="momentum-content">
-                    <!-- JS will inject momentum cards here -->
                     <div class="loading-state">
                         <div class="loader"></div>
                         <p>Analyzing regional momentum...</p>
                     </div>
                 </div>
 
-                <!-- Chart.js visualisations -->
                 <div class="charts-section">
                     <div class="chart-container">
                         <h3>🗺️ Heatmap: Momentum Over Time</h3>
@@ -71,8 +134,8 @@
             </section>
 
             <section id="standardization-panel" class="standardization-panel">
-                <h2>📊 6G Standardization Progress</h2>
-                <p class="standardization-subtitle">Real-time tracking of 3GPP Release 21 (IMT-2030) standardization.</p>
+                <h2>📊 3GPP Release 21 Standardization Status</h2>
+                <p class="standardization-subtitle">Live directory &amp; work-item tracking across 3GPP RAN and SA Working Groups.</p>
                 <div id="standardization-content" class="standardization-content">
                     <div class="loading-state">
                         <div class="loader"></div>
@@ -83,7 +146,7 @@
 
             <section id="concepts-panel" class="concepts-panel">
                 <h2>🧠 Emerging 6G Concepts</h2>
-                <p class="concepts-subtitle">Key technical ideas identified across recent 6G‑related articles.</p>
+                <p class="concepts-subtitle">Click any concept chip below to cross-filter the intelligence Explorer.</p>
                 <div id="concepts-content" class="concepts-content">
                     <div class="loading-state">
                         <div class="loader"></div>
@@ -92,20 +155,9 @@
                 </div>
             </section>
 
-            <section id="evidence-panel" class="evidence-panel">
-                <h2>🔍 Key Technical Evidence</h2>
-                <p class="evidence-subtitle">Important data points and breakthroughs extracted from recent 6G‑related articles.</p>
-                <div id="evidence-content" class="evidence-content">
-                    <div class="loading-state">
-                        <div class="loader"></div>
-                        <p>Extracting evidence signals...</p>
-                    </div>
-                </div>
-            </section>
-
             <section id="topics-panel" class="topics-panel">
-                <h2>📊 Topic Frequency</h2>
-                <p class="topics-subtitle">Most frequently mentioned 6G topics across recent articles.</p>
+                <h2>📊 Topic Signal Distribution</h2>
+                <p class="topics-subtitle">Most frequently tracked 6G technical domains across the active corpus.</p>
                 <div id="topics-chart" class="topics-chart">
                     <div class="loading-state">
                         <div class="loader"></div>
@@ -115,34 +167,83 @@
                 </div>
             </section>
 
-
-            <div id="quiet-banner" class="quiet-banner" style="display:none;">
-                <p>🔕 No new 6G signals detected this cycle — showing recent intelligence instead.</p>
-            </div>
-
-            <div id="articles-grid" class="articles-grid">
-                <!-- Articles will be injected here -->
-                <div class="loading-state">
-                    <div class="loader"></div>
-                    <p>Fetching 6G signals...</p>
+            <section id="explorer-section" class="explorer-section">
+                <div class="explorer-header">
+                    <h2>🗂️ Intelligence Signal Explorer</h2>
+                    <p class="panel-subtitle">Click any signal card to inspect its full AI Intelligence Dossier (5-axis impact, geopolitical footprint, 3GPP context &amp; evidence).</p>
                 </div>
-            </div>
+
+                <div id="category-tabs" class="category-tabs" role="tablist">
+                    <button type="button" class="cat-tab active" data-category="all">All Sectors</button>
+                    <button type="button" class="cat-tab" data-category="Vendor & Carrier Trials">🏢 Vendor &amp; Carrier Trials</button>
+                    <button type="button" class="cat-tab" data-category="Academic Research">🎓 Academic Research</button>
+                    <button type="button" class="cat-tab" data-category="Policy & Alliances">🏛️ Policy &amp; Alliances</button>
+                    <button type="button" class="cat-tab" data-category="Industry Media">📰 Industry Media</button>
+                </div>
+
+                <div class="controls">
+                    <input type="text" id="search" placeholder="Search titles, summaries, topics, or concepts...">
+                    <select id="source-filter" aria-label="Filter by Source">
+                        <option value="all">All Sources</option>
+                    </select>
+                    <select id="region-filter" aria-label="Filter by Region">
+                        <option value="all">All Regions</option>
+                        <option value="US">🇺🇸 US</option>
+                        <option value="EU">🇪🇺 EU</option>
+                        <option value="China">🇨🇳 China</option>
+                        <option value="Japan">🇯🇵 Japan</option>
+                        <option value="Korea">🇰🇷 Korea</option>
+                        <option value="India">🇮🇳 India</option>
+                    </select>
+                    <select id="horizon-filter" aria-label="Filter by Time Horizon">
+                        <option value="all">All Horizons</option>
+                        <option value="near-term">Near-Term (2026–27)</option>
+                        <option value="mid-term">Mid-Term (2028–29)</option>
+                        <option value="long-term">Long-Term (2030+)</option>
+                    </select>
+                </div>
+
+                <div id="active-filter-bar" class="active-filter-bar" style="display:none;"></div>
+
+                <div id="quiet-banner" class="quiet-banner" style="display:none;">
+                    <p>🔕 No new 6G signals detected this cycle — showing rolling intelligence archive instead.</p>
+                </div>
+
+                <div id="articles-grid" class="articles-grid">
+                    <div class="loading-state">
+                        <div class="loader"></div>
+                        <p>Fetching 6G signals...</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="evidence-panel" class="evidence-panel">
+                <h2>🔍 Attributed Technical Evidence</h2>
+                <p class="evidence-subtitle">Concrete benchmarks, field-trial numbers, and policy commitments extracted from tracked signals. Click any row to open its dossier.</p>
+                <div id="evidence-content" class="evidence-content">
+                    <div class="loading-state">
+                        <div class="loader"></div>
+                        <p>Extracting evidence signals...</p>
+                    </div>
+                </div>
+            </section>
+
             <section id="flow-section" class="flow-section">
                 <h2>🌐 Source → Target Region Influence Map</h2>
-                <p class="flow-subtitle">Shows which regions write about which world powers in 6G-related content.</p>
+                <p class="flow-subtitle">Shows which regions write about and influence which world powers in 6G-related content.</p>
                 <div id="flow-matrix" class="flow-matrix"></div>
             </section>
         </main>
 
         <footer>
-            <p>&copy; 2025–2026 6G Evolution Tracker | Built with Gemini Intelligence</p>
+            <p>&copy; 2025–2026 6G Evolution Tracker (v2 Intelligence Platform) | Powered by Gemini &amp; 3GPP Live Telemetry</p>
         </footer>
     </div>
 
-    <!-- Modal for details -->
-    <div id="modal" class="modal">
+    <!-- Intelligence Dossier Modal -->
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-content">
-            <span class="close">&times;</span>
+            <button type="button" class="close" id="modal-close" aria-label="Close modal">&times;</button>
             <div id="modal-body"></div>
         </div>
     </div>

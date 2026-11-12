@@ -57,7 +57,9 @@
     },
     "source_region": "EU",
     "summary": "Telia President and CEO, Patrik Hofbauer, joined Ericsson President and CEO, Per Narvinger, at the Ericsson Studio in Stockholm today as the companies pledged to collaborate on the path to 6G to position Sweden as a European frontrunner.",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "category": "Vendor & Carrier Trials",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "99c60c300881c5f05dbff2e7cda9f29e",
@@ -115,7 +117,9 @@
     },
     "source_region": "Other",
     "summary": "The emergence of sixth-generation (6G) wireless networks is driving the need for secure group key generation mechanisms resilient to quantum-computing attacks. Conventional quantum key distribution (QKD) protocols are designed for point-to-point communication and are therefore not directly applicable to group key establishment. To address this limitation, this paper proposes a scalable High-Altitude Platform (HAP)-assisted multipartite QKD network architecture that integrates $N$-GHZ-state protocols with a Time Division Multiple Access (TDMA) scheme over free-space optical (FSO) channels. The performance of the proposed system is evaluated using a Qiskit-based simulation framework that incorporates realistic physical-layer impairments of FSO links. Simulation results demonstrate that the proposed architecture significantly improves the group secret key rate (SKR) compared to conventional bipartite approaches, while effectively reducing overall network execution delay. In addition, the analysis reveals the impact of channel impairments and provides practical design insights, such as optimal beam-waist control. The proposed framework demonstrates the potential of HAP-assisted multipartite QKD as an effective security solution for future large-scale 6G wireless networks supporting secure group communications.",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "category": "Academic Research",
+    "time_horizon": "long-term"
   },
   {
     "article_id": "388cf1e8fc79875fea3d5a35f191dc5a",
@@ -177,7 +181,9 @@
     },
     "source_region": "EU",
     "summary": "6G-OPTICON, AGENTIC6G, MAGIC6G, PROSPERO and SIXG launch a Call 4 & 5 Stream B-01-01 collaboration initiative for targeted collaboration Stream B-01-01 Sibling Projects First Collaboration Meeting The five projects funded [\u2026] The post Five SNS JU sibling projects unite to amplify the impact of European 6G research appeared first on SNS JU .",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "category": "Policy & Alliances",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "1ecb7d4d023673ecdcc37ca234e2d840",
@@ -237,7 +243,9 @@
     },
     "source_region": "EU",
     "summary": "Telia and Ericsson broke 6G development out of the laboratory, commencing field trials of technology the companies believe could put Sweden at the forefront of the next-generation systems. The post Telia, Ericsson broaden 6G research appeared first on Mobile World Live .",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "b8c1e0e2cdc5e44d936389af04811b39",
@@ -289,7 +297,9 @@
     },
     "source_region": "EU",
     "summary": "Also in today's EMEA regional roundup: Telia conducts 6G trials with Ericsson; Telef\u00f3nica offloads call centers in Germany; TIM invests in unified comms.",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "39494145b9c45f0bb6e9eb8f3a2d7464",
@@ -342,7 +352,9 @@
     },
     "source_region": "EU",
     "summary": "Cambridge, UK-based CBNG has gone into administration, affecting about 75 jobs, in the wake of Verizon's decision to not use its millimeter wave product for 5G fixed wireless access.",
-    "date": "2026-10-30"
+    "date": "2026-10-30",
+    "category": "Industry Media",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "204668d9a262132393e5efe91671fbb3",
@@ -405,7 +417,9 @@
     },
     "source_region": "Other",
     "summary": "Connected, cooperative, and automated mobility (CCAM) is a key enabler of future intelligent transportation systems, requiring seamless integration of communication, sensing, computing, and automation technologies. This paper surveys the state of the art in CCAM, focusing on key use cases and performance indicators, enabling technologies, system architectures, and standardization and regulatory developments relevant to large-scale deployment. Particular attention is given to cooperative perception, collective awareness, artificial intelligence and machine learning as fundamental building blocks of future CCAM ecosystems. The paper further identifies major research challenges related to scalability, interoperability, and real-time operation in highly dynamic mobile environments. Finally, it outlines future research directions toward achieving large-scale, safe, and resilient CCAM systems supported by next-generation communication networks.",
-    "date": "2026-10-30"
+    "date": "2026-10-30",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "5a4e76f692a415749ea731aa8c504c66",
@@ -465,7 +479,9 @@
     },
     "source_region": "Other",
     "summary": "Deploying 6G network slices across administrative domains requires an online decision for each arriving request: which domain hosts each virtual network function, how traffic crosses domain boundaries, and whether the slice is admitted. This joint decision problem is NP-hard under continuous arrivals. Experiments on a parametrized family of multi-domain topologies show that no fixed planning strategy dominates across all regimes: the performance ranking reverses between topology classes, and feasible placements exist for most rejected requests but remain undiscovered. These findings identify the plan layer as the decisive performance lever. We introduce ORION, a hierarchical orchestrator in which two LLM agents translate service intents into structured requests and generate abstract placement plans. A cooperative multi-agent RL coordinator selects the cross-domain partition, treating the plan as a persistent soft prior, while per-domain agents place the functions. ORION main contribution lies at the plan layer: an outcome-driven episodic memory that records, for each completed attempt, the network-condition profile, the proposed plan, and its verified feasibility outcome. The memory feeds verified successes and labelled failures back to the planner, thereby closing the adaptation loop using deployment feasibility rather than a scalar reward assigned to the planner's own proposals. To isolate the effect of the plan quality, we evaluate the planner on held-out topology families while keeping the downstream selection and execution mechanisms fixed. Under this controlled setting, the proposed memory improves admission by $4.6$--$11.5$ percentage points over the same planner without memory, while importance-based retention accounts for most of the improvement over a first-in-first-out store.",
-    "date": "2026-10-30"
+    "date": "2026-10-30",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "43d6a372e10dd92c1fa3306e0abd1e26",
@@ -525,7 +541,9 @@
     },
     "source_region": "Other",
     "summary": "Two direct-to-device services, one from GEO, one from LEO In sum \u2013 what to know: For all the discussion of 6G architectures and WRC-27 agenda items, direct-to-device (D2D) is already a\u2026",
-    "date": "2026-10-29"
+    "date": "2026-10-29",
+    "category": "Industry Media",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "d60034a4b1c3c8b888a6f034d4ee81dc",
@@ -582,7 +600,9 @@
     },
     "source_region": "US",
     "summary": "New 6G reference-device types, higher uplink modulation for fixed wireless access and open questions on migration as Release 21 takes shape What you should know: As discussed in our previous\u2026",
-    "date": "2026-10-29"
+    "date": "2026-10-29",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "5b3ec0c2802cb94a61ee5d394b72ba2b",
@@ -638,7 +658,9 @@
     },
     "source_region": "US",
     "summary": "T-Mobile reports Q3 earnings and says it aims to be first with 6G in the US. It also continues to rule out an MVNO deal with SpaceX's Starlink.",
-    "date": "2026-10-29"
+    "date": "2026-10-29",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "3799c3857f7f7fd4d6eb406d43b24211",
@@ -699,7 +721,9 @@
     },
     "source_region": "EU",
     "summary": "Research project 6G NeXt is considering true 3D holography as a use case, setting requirements on the communication as well as the computing infrastructure. In a future holographic communication service, clients are widely spread in the network and cooperatively interact with each other. Especially for holographic communication high processing power is required as well. This makes a high-speed distributed backbone computing infrastructure, which realizes the concept of split computing, inevitable. Furthermore, tight integration between processing facilities and wireless networks is required in order to provide an immersive user experience. This paper illustrates true 3D holographic communication and its requirements. Afterward, an appropriate solution approach is elaborated. Here, novel technological approaches are discussed based on a proposed overall communication and computing architecture.",
-    "date": "2026-10-29"
+    "date": "2026-10-29",
+    "category": "Academic Research",
+    "time_horizon": "long-term"
   },
   {
     "article_id": "2cc0ffcdc5cfb347d6676cf4de75dba3",
@@ -710,7 +734,9 @@
     "ai_insights": null,
     "source_region": "Other",
     "summary": "arXiv:2610.36147v1 Announce Type: new Abstract: Reliable low-latency connectivity for real-time applications is a key requirement for 5G and future 6G non-terrestrial networks. Low Earth Orbit satellites enable global coverage but impose long propagation delays, rapid channel variations, and delayed feedback, which challenge conventional link adaptation algorithms designed for terrestrial networks. To address this problem, the paper proposes a Multi-Level Outer-Loop Link Adaptation (ML-OLLA) algorithm that assigns a dedicated target block error rate and an independent adaptation process for each transmission attempt. With ML-OLLA, early transmission attempts use higher-rate modulation and coding schemes (MCSs), while later ones use more robust MCSs. The core contribution of this work is a low-complexity data-driven parameter selection method that determines ML-OLLA parameters. Numerical results obtained with ns-3 show that the proposed ML-OLLA algorithm increases the system capacity by up to four times and reduces the minimum supported latency budget. In particular, for the 99.9% reliability target, ML-OLLA reduces the minimum supported latency budget from 60 ms to 40 ms compared with the baseline OLLA.",
-    "date": "2026-10-28"
+    "date": "2026-10-28",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "67b08003602a9065b1d92db18f53cda8",
@@ -771,7 +797,9 @@
     },
     "source_region": "US",
     "summary": "From the newsletter (October 28; sign-up or follow if you want it sooner): Amazon Leo\u2019s $11.5bn Globalstar deal intensifies the direct-to-device satellite race, while Bell Canada\u2019s tower valuation highlights infrastructure\u2019s\u2026",
-    "date": "2026-10-28"
+    "date": "2026-10-28",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "d22f0c720b5c085d7115cc672edc1921",
@@ -782,7 +810,9 @@
     "ai_insights": null,
     "source_region": "Other",
     "summary": "HPE unifies EdgeConnect, HPE Mist and HPE Aruba Central under an AI-native framework, delivering end-to-end network and security visibility from edge to cloud.",
-    "date": "2026-10-28"
+    "date": "2026-10-28",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "9d375a92577fd2b7d5062ba37b29e244",
@@ -840,7 +870,9 @@
     },
     "source_region": "EU",
     "summary": "Join us for the iTrust6G Final Webinar: Project Innovations and Achievements and discover how we are helping shape the future of trustworthy, resilient, and secure 6G networks. iTrust6G project has [\u2026] The post iTrust6G Final Webinar appeared first on SNS JU .",
-    "date": "2026-10-27"
+    "date": "2026-10-27",
+    "category": "Policy & Alliances",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "2bbf0e1fe798544d4e6c30d3d78234aa",
@@ -851,7 +883,9 @@
     "ai_insights": null,
     "source_region": "Other",
     "summary": "Sensing, physical AI and spectrum lead the 6G business case In sum \u2013 what to know: 6G monetization will depend on selling business outcomes and intelligent automation rather than connectivity\u2026",
-    "date": "2026-10-27"
+    "date": "2026-10-27",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "ecf5d1be962a7e37c5894cc66cecf58d",
@@ -862,7 +896,9 @@
     "ai_insights": null,
     "source_region": "Other",
     "summary": "Verizon CTO Yago Tenorio says 6G needs an architectural rethink to handle AI-driven uplink demand, avoid repeating 5G\u2019s standardization mistakes, and embed autonomous network operations and commercial use cases from\u2026",
-    "date": "2026-10-27"
+    "date": "2026-10-27",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "9c98f724f97817f055f5c54b2920c763",
@@ -922,7 +958,9 @@
     },
     "source_region": "EU",
     "summary": "The fourth session of the 6G-PATH T5.3 Tutorials & Third-Party Training series takes place online on Tuesday, 27 October 2026, 15:00\u201316:00 CET. It focuses on security and policy enforcement and [\u2026] The post 6G-PATH Training Session 4: Secure API Access + Policy Enforcement appeared first on SNS JU .",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "category": "Policy & Alliances",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "a161cabec9cdc16f49e1d11a6d9de385",
@@ -980,7 +1018,9 @@
     },
     "source_region": "EU",
     "summary": "Also in today's EMEA regional roundup: O2, Nokia test AI-RAN in London; Ofcom counts the customer complaints; DNA climbs aboard the 6G-Rocket.",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "category": "Industry Media",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "6f782ccb18fd9d4ea716bcd14bb2c6fb",
@@ -1038,7 +1078,9 @@
     },
     "source_region": "US",
     "summary": "Verizon reveals 1-Gig FWA service using millimeter wave to add 10 to 15 million high-speed broadband premises as overall Q3 subscriber growth surges.",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "category": "Industry Media",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "a72ca28c5b907d8adcd7ca78353c2b93",
@@ -1096,7 +1138,9 @@
     },
     "source_region": "EU",
     "summary": "The new Digital Arena Sweden initiative will connect advanced technology with real-world challenges across the country.",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "category": "Vendor & Carrier Trials",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "cb887710e8665305fbb27554845bb8dd",
@@ -1159,7 +1203,9 @@
     },
     "source_region": "Other",
     "summary": "Reliable low-latency connectivity for real-time applications is a key requirement for 5G and future 6G non-terrestrial networks. Low Earth Orbit satellites enable global coverage but impose long propagation delays, rapid channel variations, and delayed feedback, which challenge conventional link adaptation algorithms designed for terrestrial networks. To address this problem, the paper proposes a Multi-Level Outer-Loop Link Adaptation (ML-OLLA) algorithm that assigns a dedicated target block error rate and an independent adaptation process for each transmission attempt. With ML-OLLA, early transmission attempts use higher-rate modulation and coding schemes (MCSs), while later ones use more robust MCSs. The core contribution of this work is a low-complexity data-driven parameter selection method that determines ML-OLLA parameters. Numerical results obtained with ns-3 show that the proposed ML-OLLA algorithm increases the system capacity by up to four times and reduces the minimum supported latency budget. In particular, for the 99.9% reliability target, ML-OLLA reduces the minimum supported latency budget from 60 ms to 40 ms compared with the baseline OLLA.",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "a7866e23254ce215d44d20dcd7cbb669",
@@ -1220,7 +1266,9 @@
     },
     "source_region": "Other",
     "summary": "Satellite communication systems are increasingly relied upon for connectivity in remote areas and are expected to play a pivotal role in 6G networks, operating under high round-trip times and packet loss where forward error correction is essential. This work evaluates Reed-Solomon (RS) coding, Random Linear Network Coding (RLNC), and a combined RS+RLNC hybrid over a three-hop satellite channel whose loss statistics are derived from orbital geometry and link-budget calculations rather than assumed, comparing RS and RLNC at matched code rates of 0.800. The central finding is the \\emph{bridging property} of RLNC: every RS code rate collapses above a crossover threshold $p^*$, while RLNC operates continuously through all failure regions with overhead growing as $1/(1-p)$. At rate~0.800, $p^* \\approx 0.21$. Under the derived satcom channel with mean burst duration 166~minutes, RS$(255,204)$ is impractical despite an average loss rate of 1%, while RLNC requires 15.5~Mbit to recover all 1000 packets. An RS+RLNC hybrid reduces overhead by 19% relative to pure RLNC at BER$=10^{-3}$. To the authors' knowledge, this is the first analytical derivation of the rate-normalised crossover $p^*$ between RS and RLNC and the first experimental confirmation of the bridging property under a physically derived satellite channel model.",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "999ae24eaf6d3f02853a41f6752615d3",
@@ -1284,7 +1332,9 @@
     },
     "source_region": "Other",
     "summary": "Emerging 6G control planes would compose Large Language Model (LLM) agents that exchange interpreted conclusions, so hallucinations can propagate even over error-free transport. Recent architectures audit each message locally against the sender's observation mask, but isolated audits miss collective behavior. Modeling the agent society as a cellular sheaf, we establish three laws valid on arbitrary topologies. First, the composition law: network-wide divergence exceeds the sum of per-agent audit scores by exactly their hidden total correlation. This blind spot masks up to 23% of joint divergence and, because the declared signal cancels in the cognitive signal-to-noise ratio (SNR), overstates it by $1.14$ dB purely through topology; the resulting trust inflation preserves valid consensus states but slows convergence. Second, the scaling law: reconciliation decouples across metric counters, so the worst-connected dimension sets the pace. Consistency time grows for a society size $n$ as $\u03a9(n^{2/d})$ on polynomial-growth topologies of degree $d$, and paths breach a $1$ s near-real-time budget at $n^\\ast=13$ agents, whereas expanders ($\u0398(1)$) and radius-3 local audits ($O(1)$, $\\approx300$ ms) stay bounded. Third, the consistency-time law: the timing error from omitted correlations is one-sided and capped by the worst-measured link. These laws, validated on simulated topologies and deployed LLM societies, give provable worst-case latency ceilings for near-real-time operation.",
-    "date": "2026-10-25"
+    "date": "2026-10-25",
+    "category": "Academic Research",
+    "time_horizon": "long-term"
   },
   {
     "article_id": "4d3f22ab2cd38916614bbfeefe5ac3cf",
@@ -1345,7 +1395,9 @@
     },
     "source_region": "EU",
     "summary": "The sixth generation (6G) of networks is supported by increased bandwidth, automation through the use of O-RAN technologies. Simultaneously though autonomous operation leads to an extensive threat surface and sophisticated attacks. Understanding the attack impact, the Tactics, Techniques and Procedures that are used by attackers is extremely challenging, but however is crucial for developing defense and mitigation strategies against them. This paper evaluates a targeted attack chain against a virtualized, 6G-oriented O-RAN testbed in which the F1 midhaul interface is accessible to an attacker and transport-layer protection is not enabled. The attack disrupts the legitimate O-DU association, introduces a rogue O-DU using observed configuration parameters, and intercepts user-plane traffic. The attack was evaluated in a fully virtualized testbed based on Open5GS, the srsRAN Project, FlexRIC, and an Electric Vehicle (EV) charging infrastructure based on OCPP 1.6.",
-    "date": "2026-10-24"
+    "date": "2026-10-24",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "8d924140a923bab7b11e57e2f5b42221",
@@ -1404,7 +1456,9 @@
     },
     "source_region": "EU",
     "summary": "Nokia Corporation Interim report 22 October 2026 at 08:00 EEST Nokia Corporation Interim Report for Q3 2026 Nokia delivers strong net sales and profit growth Q3 net sales grew 9% y-o-y on a constant currency basis (+10% reported). Network Infrastructure net sales grew 15% y-o-y on a constant currency basis, led by IP Networks growing 43% and Optical Networks 18%. Group net sales to AI & Cloud customers grew 123% and order intake 118%. Mobile Infrastructure net sales grew 5% y-o-y, in part due to acceleration of revenue from Q4 into Q3. The segment benefited from product mix, commercial discipline and continued execution of the cost reduction program. Q3 comparable gross margin was largely stable y-o-y at 44.6%. Reported gross margin declined 220bps to 42.2%. Q3 comparable operating margin increased 220bps y-o-y to 11.7% benefiting from revenue growth and operating efficiency. Reported operating margin declined 160bps to 3.8% due to accelerated restructuring and integration cost. Q3 comparable diluted EPS from continued operations of EUR 0.09; reported diluted EPS from continued operations of EUR 0.03. Nokia's full year financial outlook is unchanged. \"Team Nokia continues to deliver on our commitments as we execute against our strategy. In Q3, we grew net sales by 9% and improved comparable operating margin by 220 basis points. We continue to simplify our portfolio, and we are on track to complete the Infinera integration by the end of 2026, one year ahead of plan with EUR 200 million of net synergies. In AI & Cloud, net sales more than doubled year-over-year and we secured EUR 1.5 billion in new orders. Our strong order backlog also positions us for future growth. We expect our combined Optical and IP Networks businesses to grow between 25% and 30% in 2027. Nokia\u2019s strengths are uniquely suited to meet growing demands for AI infrastructure that is larger, more distributed and hyperconnected. We are investing where we can differentiate and co-innovate with hyperscalers. Our partnership with Google in support of their EUR 13 billion investment in Finland is an example of how our optical and IP networks provide the critical connectivity AI infrastructure requires. AI-native networks are moving into the physical world, and our AI-RAN platform is being developed to deliver the performance needed for this market. Together with T-Mobile and NVIDIA, we completed the world\u2019s first AI-RAN call in a live operator network in line with the commitment we announced last year. As we move towards commercial deployment the features and spectral efficiency delivered by our platform are uniquely differentiated in the market. Overall, growth is accelerating, operating leverage is becoming more visible and I\u2019m confident in the long-term shareholder value Team Nokia is creating.\" Justin Hotard , President and CEO This is a summary of the Nokia Corporation Interim Report for Q3 2026 published today. Nokia only publishes a summary of its financial reports in stock exchange releases. The summary focuses on Nokia Group's financial information as well as on Nokia's outlook. The detailed, segment-level discussion will be available in the complete financial report hosted at www.nokia.com/financials . Investors should not solely rely on summaries of Nokia's financial reports and should also review the complete reports with tables. FINANCIAL RESULTS EUR million (except for EPS in EUR) Q3'26 Q3'25 YoY change Q1-Q3'26 Q1-Q3'25 YoY change Reported results Net sales 5 154 4 700 10% 14 402 13 443 7% Gross margin % 42.2% 44.4% (220)bps 43.7% 43.5% 20bps Operating profit 196 252 (22)% 229 403 (43)% Operating margin % 3.8% 5.4% (160)bps 1.6% 3.0% (140)bps Profit from continuing operations 176 90 96% 307 150 105% Loss from discontinued operations (21) (10) (59) (34) Profit for the period 156 80 95% 248 116 114% EPS from continuing operations, diluted 0.03 0.01 200% 0.05 0.02 150% Net cash and interest-bearing financial investments 2 584 3 001 (14)% 2 584 3 001 (14)% Comparable results Net sales 5 154 4 705 10% 14 405 13 453 7% Constant currency and portfolio YoY change 9% 7% Gross margin % 44.6% 44.8% (20)bps 45.5% 44.4% 110bps Operating profit 605 448 35% 1 340 1 024 31% Operating margin % 11.7% 9.5% 220bps 9.3% 7.6% 170bps Profit from continuing operations 498 334 49% 1 223 760 61% EPS from continuing operations, diluted 0.09 0.06 50% 0.21 0.13 62% Segment results Network Infrastructure Mobile Infrastructure Portfolio Businesses EUR million Q3'26 Q3'25 Q3'26 Q3'25 Q3'26 Q3'25 Net sales 2 158 1 850 2 902 2 755 96 97 YoY change 17% 5% (1)% Constant currency YoY change 15% 5% (2)% Gross margin % 41.2% 42.7% 47.5% 47.3% 31.3% 18.6% Operating profit/(loss) 216 143 420 355 3 (4) Operating margin % 10.0% 7.7% 14.5% 12.9% 3.1% (4.1)% OUTLOOK Full Year 2026 Comparable operating profit (1),(2) EUR 2.1 billion to EUR 2.6 billion 1 Please refer to Alternative performance measures section in Nokia Corporation Interim Report for Q3 2026 for a full explanation of how this term is defined. 2 Outlook is based on a EUR:USD rate of 1.14 for the remainder of 2026. The outlook and the underlying outlook assumptions are forward-looking statements subject to a number of risks and uncertainties as described or referred to in the Risk Factors section later in this release. Along with Nokia's official outlook target provided above, Nokia provides the below assumptions that support the group level financial outlook for 2026. Full year 2026 Comment Q4 seasonality Nokia assumes a 20% to 24% q-o-q increase in net sales in Q4. Comparable operating profit: Nokia assumes a typically strong q-o-q increase in operating profit in Q4 to deliver full year operating profit above the mid-point of our comparable operating profit outlook. Network Infrastructure net sales growth (1) 12 - 14% This incorporates an updated assumption for combined Optical and IP Networks to grow somewhat above Nokia's prior 18-20% assumption in 2026. Comparable financial income and expenses Positive EUR 300 to 400 million (update) Strong income from Nokia's venture fund investments is leading to an increase in the outlook assumption for 2026. Comparable income tax rate ~26% (update) Nokia's effective tax rate remains sensitive to geographic mix. Cash outflows related to income taxes EUR 500 million Capital expenditures EUR 750 - 850 million (update) Reduced assumption partially due to some changes in real estate plans and the timing of some of the cash impact of manufacturing investments moving to 2027. Nokia's optical manufacturing expansion plans remain on-track, this only relates to timing of some cash payments. Free cash flow conversion from comparable operating profit 35% to 55% (update) Nokia is lowering its FCF conversion assumption due to investments the company is making in working capital during 2026 to secure supply and support the growth opportunity in 2027 along with accelerated restructuring. Nokia is now planning to invest an additional EUR 400 million in working capital this year. Restructuring and associated charges related to cost savings programs EUR 1 100 million (update) Nokia has increased the scale of some of its restructuring programs as it accelerates efforts to simplify the company's operations and location strategy and increase operating leverage in the business going forward. Restructuring and associated cash outflows EUR 800 - 900 million (update) Restructuring and related cash outflows relating to all Nokia restructuring programs. 1 Net sales growth assumption is on a constant currency and portfolio basis. SHAREHOLDER DISTRIBUTION Dividend Under the authorization by the Annual General Meeting held on 9 April 2026, the Board of Directors may resolve on the distribution of an aggregate maximum of EUR 0.14 per share to be paid in respect of financial year 2025. The authorization will be used to distribute dividend and/or assets from the reserve for invested unrestricted equity in four installments during the authorization period unless the Board decides otherwise for a justified reason. On 22 October 2026, the Board resolved to distribute a dividend of EUR 0.03 per share. The dividend record date is 27 October 2026 and the dividend will be paid on 5 November 2026. The actual dividend payment date outside Finland will be determined by the practices of the intermediary banks transferring the dividend payments. Following this announced distribution, the Board\u2019s remaining distribution authorization is a maximum of EUR 0.03 per share. RISK FACTORS Nokia and its businesses are exposed to a number of risks and uncertainties which include but are not limited to: Competitive intensity, which is expected to continue at a high level as some competitors seek to take share; Changes in customer network investments related to their ability to monetize the network or opportunities related to AI and data center growth; Our ability to ensure competitiveness of our product roadmaps and costs through additional R&D investments; Our ability to procure or manufacture certain components (e.g. semiconductors), the costs thereof and our ability to align our inventory levels and supplier commitments with customer demand Disturbance in the global supply chain; Impact of inflation, increased global macro-uncertainty, major currency fluctuations, changes in tariffs and higher interest rates; Potential economic impact and disruption of global pandemics; War or other geopolitical conflicts, disruptions and potential costs thereof; Other macroeconomic, industry and competitive developments; Timing and value of new, renewed and existing patent licensing agreements with licensees; Results in technology licensing; costs to protect and enforce our intellectual property rights; on-going litigation with respect to licensing and regulatory landscape for patent licensing; The outcomes of on-going and potential disputes and litigation; Our ability to execute, complete, successfully integrate and realize the expected benefits from transactions; Timing of completions and acceptances of certain projects; Our product and regional mix; Uncertainty in forecasting income tax expenses and cash outflows, over the long-term, as they are also subject to possible changes due to business mix, the timing of patent licensing cash flow and changes in tax legislation, including potential tax reforms in various countries and OECD initiatives; Our ability to utilize our Finnish deferred tax assets and their recognition on our balance sheet; Our ability to meet our sustainability and other ESG targets, including our targets relating to greenhouse gas emissions; as well the risk factors specified under Forward-looking statements of this release, and our 2025 annual report on Form 20-F published on 5 March 2026 under Operating and financial review and prospects-Risk factors. FORWARD-LOOKING STATEMENTS Certain statements herein that are not historical facts are forward-looking statements. These forward-looking statements reflect Nokia's current expectations and views of future developments and include statements regarding: A) expectations, plans, benefits or outlook related to our strategies, projects, programs, products, growth management, licenses, operational key performance indicators and decisions on market exits; B) expectations, plans or benefits related to future performance of our businesses (including the expected impact, timing and duration of geopolitical conflicts and the general or regional macroeconomic conditions on our businesses, our supply chain, the timing of market changes or turning points in demand and our customers\u2019 businesses) and any future dividends and other distributions of profit; C) expectations and targets regarding financial performance and results of operations, including market share, prices, net sales, income, margins, cash flows, cost savings, the timing of receivables, operating expenses, provisions, impairments, tariffs, taxes, currency exchange rates, hedging, investment funds, inflation, product cost reductions, competitiveness, value creation, revenue generation in any specific region, and licensing income and payments; D) our ability to execute, expectations, plans or benefits related to transactions, investments and changes in organizational structure and operating model; E) impact on revenue with respect to litigation/renewal discussions; and F) any statements preceded by or including \"anticipate\", \u201ccontinue\u201d, \u201cbelieve\u201d, \u201cenvisage\u201d, \u201cexpect\u201d, \u201caim\u201d, \u201cwill\u201d, \u201ctarget\u201d, \u201cmay\u201d, \u201cwould\u201d, \u201ccould\u201c, \"see\", \u201cplan\u201d, \u201censure\u201d or similar expressions. These forward-looking statements are subject to a number of risks and uncertainties, many of which are beyond our control, which could cause our actual results to differ materially from such statements. These statements are based on management\u2019s best assumptions and beliefs in light of the information currently available to them. These forward-looking statements are only predictions based upon our current expectations and views of future events and developments and are subject to risks and uncertainties that are difficult to predict because they relate to events and depend on circumstances that will occur in the future. Factors, including risks and uncertainties that could cause these differences, include those risks and uncertainties identified in the Risk Factors above. ANALYST WEBCAST Nokia's webcast will begin on 22 October 2026 at 3.00 p.m. Finnish time (EEST). The webcast will last approximately 60 minutes. The webcast will be a presentation followed by a Q&A session. Presentation slides will be available for download at www.nokia.com/financials . A link to the webcast will be available at www.nokia.com/financials . Media representatives may join the conference call via the link, where dial-in details are also available. FINANCIAL CALENDAR Nokia plans to publish its fourth quarter and full year 2026 results on 28 January 2027. About Nokia Nokia is a global leader in connectivity infrastructure, enabling the AI supercycle. We build networks that connect intelligence and deliver a comprehensive connectivity solution across fixed, mobile, IP, optical, core, and data center networks. With security by design, AI-driven innovation, and AI-optimized architecture, Nokia delivers trusted infrastructure that enables AI to scale and advances connectivity to secure a brighter world. Inquiries: Nokia Communications Phone: +358 10 448 4900 Email: press.services@nokia.com Maria Vaismaa, Vice President, Corporate Communications Nokia Investor Relations Phone: +358 931 580 507 Email: investor.relations@nokia.com Attachment 2026_Q3_Nokia_ Earnings_release_English",
-    "date": "2026-10-22"
+    "date": "2026-10-22",
+    "category": "Vendor & Carrier Trials",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "b62078a0fbcc29ee842e00eb6766c250",
@@ -1462,7 +1516,9 @@
     },
     "source_region": "EU",
     "summary": "Five selected proposals to strengthen Europe\u2019s leadership in AI-native 6G, large-scale experimentation, connected devices and international partnerships. Riga, 22 October 2026 \u2013 At Techritory 2026, the European Smart Networks and [\u2026] The post \u20ac22 million to turn Europe\u2019s 6G research into industrial innovation appeared first on SNS JU .",
-    "date": "2026-10-22"
+    "date": "2026-10-22",
+    "category": "Policy & Alliances",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "f1a8e150f7eaf457ced2b8ceb17a9a5d",
@@ -1527,7 +1583,9 @@
     },
     "source_region": "EU",
     "summary": "Nokia today announced the next step in how it is bringing AI-native networks to commercial reality with NVIDIA, with new capabilities that apply AI within radio processing, support intelligence close to where data is generated and extend governed AI agents for cross-domain network operations.",
-    "date": "2026-10-21"
+    "date": "2026-10-21",
+    "category": "Vendor & Carrier Trials",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "944dc79273418258382a290d2b68edde",
@@ -1586,7 +1644,9 @@
     },
     "source_region": "EU",
     "summary": "How can sustainability principles be translated into measurable indicators that influence the design of future 6G systems? In this public webinar, which will be organised on Thursday 12 November 2026 [\u2026] The post SUSTAIN-6G Webinar: (A methodology for) Defining 6G Sustainability Requirements from a Value/KVI Perspective appeared first on SNS JU .",
-    "date": "2026-10-21"
+    "date": "2026-10-21",
+    "category": "Policy & Alliances",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "4286d0cde5f3711ad8a1d25efb067b9b",
@@ -1649,7 +1709,9 @@
     },
     "source_region": "Other",
     "summary": "Collecting relevant data from Internet of Things devices under freshness and energy constraints is a key challenge in 6G edge networks. A lightweight neural network on the device filters irrelevant observations, but storing it in dynamic random access memory consumes refresh energy during standby. This letter proposes a pull-based framework where an edge server remotely activates and approximates memory and jointly selects the activation timing, refresh period, model size, and transmission threshold. We derive the expected freshness and energy over erasure channels in closed form and show that the scheme consumes less energy than an always-on baseline under the same freshness constraint.",
-    "date": "2026-10-21"
+    "date": "2026-10-21",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "72b66d85e93e1bcad256f3984e4f0cee",
@@ -1711,7 +1773,9 @@
     },
     "source_region": "EU",
     "summary": "Espoo, Finland \u2013 Nokia today announced an agreement with SoftBank Corp. to conduct a commercial AI-RAN field trial in Japan in 2027. The planned deployment will use Nokia\u2019s anyRAN software on SoftBank\u2019s AITRAS, its core platform for AI-RAN, with NVIDIA Aerial RAN Computer (ARC), in conjunction with the AITRAS Orchestrator. The companies plan to validate AI-RAN technology in a commercial network environment under commercial traffic conditions. The upcoming field trial will assess key AI-RAN capabilities in a live commercial network environment and represents an important step in SoftBank\u2019s efforts to commercialize AI-RAN. It will also advance Nokia\u2019s AI-RAN commercialization roadmap by moving the technology from laboratory development toward real-world deployment. The planned trial will combine Nokia\u2019s AI-native anyRAN Cloud RAN software on a SoftBank AITRAS platform with NVIDIA\u2019s ARC platform and the AITRAS Orchestrator. The accelerated computing platform incorporates an NVIDIA Grace CPU, NVIDIA RTX PRO 4500 GPU and NVIDIA ConnectX-8 networking, providing the computing and high-bandwidth, low-latency connectivity needed to run commercial RAN workloads on cloud-native infrastructure. The AITRAS Orchestrator will support the orchestration of AI and RAN workloads within the trial environment, while NVIDIA\u2019s programmable accelerated computing platform and NVIDIA CUDA ecosystem provide a software-defined foundation for continued AI-RAN innovation and an evolution path toward AI-native 6G. The trial will also demonstrate how Nokia's AI-native anyRAN software can operate within the SoftBank AITRAS platform architecture, highlighting deployment flexibility beyond traditional RAN implementations. As demand for generative, agentic and physical AI applications continues to grow, operators require networks that can efficiently support increasing data volumes while enabling new AI-driven services closer to the end user. By combining Nokia\u2019s AI-native RAN software with NVIDIA accelerated computing, AI-RAN brings radio and AI workloads onto a common platform, helping operators improve infrastructure utilization, accelerate innovation and unlock new revenue opportunities. The agreement builds on Nokia and SoftBank\u2019s ongoing collaboration in AI-RAN, supported by NVIDIA\u2019s accelerated computing node. The planned field trial will bring together Nokia\u2019s AI-native RAN software with SoftBank\u2019s AITRAS platform including the AITRAS Orchestrator to test AI-RAN under commercial traffic conditions. The collaboration will explore how AI and RAN workloads can be orchestrated on a common platform while preserving carrier-grade RAN operational requirements. Integration between Nokia MantaRay and the AITRAS Orchestrator will help enable coordinated management of AI and RAN resources, creating a foundation for future AI-native network architectures. The trial will contribute to the broader industry transition toward AI-native network architectures and explore how operators can introduce new capabilities faster while supporting emerging AI applications at the network edge. The planned trial will also explore AI-RAN\u2019s potential to support richer AI-driven experiences, lower-latency services and new applications powered by real-time intelligence. Future use cases could include physical AI, immersive digital experiences, robotics and autonomous systems that require close interaction between AI and connectivity.",
-    "date": "2026-10-20"
+    "date": "2026-10-20",
+    "category": "Vendor & Carrier Trials",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "65ba5224b54daf4762d9f6ca1c1e3147",
@@ -1771,7 +1835,9 @@
     },
     "source_region": "EU",
     "summary": "Singtel and Ericsson today announced a five-year strategic partnership to advance Singapore's 5G capabilities, accelerate the adoption of AI-native applications and deliver more reliable, intelligent connectivity for businesses and consumers.",
-    "date": "2026-10-20"
+    "date": "2026-10-20",
+    "category": "Vendor & Carrier Trials",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "a54b6ac07a106d9ef6eb9123c5f9262c",
@@ -1831,7 +1897,9 @@
     },
     "source_region": "Other",
     "summary": "Random Linear Network Coding (RLNC), and in particular Sliding Window RLNC (SW-RLNC), is a promising approach for reliable, low-latency communication in dynamic environments such as 6G and non-terrestrial networks. While prior work has largely focused on encoder-side parameter tuning, such as the code rate and coding window size, decoder-side design remains comparatively underexplored despite its direct impact on end-to-end performance. This paper addresses decoding window management, namely the policies governing window-boundary updates, removal of obsolete packets, and delivery of recovered packets to upper layers, and shows that these policies critically shape the trade-off between computational complexity and decoding performance, particularly in-order delivery delay. We derive sufficient conditions under which packets can be safely removed from the decoding window without compromising decodability or violating in-order delivery guarantees, and, building on these conditions, propose two lightweight decoding window management schemes. Through extensive simulation-based evaluation across a range of channel conditions and code rates, we show that both schemes preserve decoding efficiency while substantially reducing decoding complexity, and that one additionally achieves a marked reduction in in-order delivery delay. These results establish decoding window management as a key design dimension for practical SW-RLNC systems.",
-    "date": "2026-10-20"
+    "date": "2026-10-20",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "870f11cf0d198f96be4b9aab83603cdc",
@@ -1895,7 +1963,9 @@
     },
     "source_region": "EU",
     "summary": "6G will be designed faster than it can be built: AI-driven search already proposes physical-layer algorithms at machine speed, while carrying a single one onto embedded baseband silicon remains specialist work. That silicon imposes hard memory and numeric limits, but also exposes cost structures a GPU lacks, and a design flow that never runs on the target sees neither. We present an agentic workflow in which an LLM coding agent implements algorithms on a commercial baseband SoC, optimizes them down to agent-written vector assembly, and validates them on silicon. The agent is guided by a knowledge base of measured platform facts, checked at every step against evaluators it is instructed never to edit, and metered per phase. We showcase the workflow on an AI-discovered orthogonal time frequency space (OTFS) detector portfolio on the open 6G4All platform. It yields twelve kernels that run cycle-exactly on silicon, their optimized versions at 18k-405k cycles (30-660 $\u03bc$s) per frame. It also yields a new detector shaped by the chip's measured costs that needs 13.9% fewer cycles than the port of the discovered detector while matching its error rate, with a measured edge our evaluation cannot statistically resolve, a structure that a hardware-blind search objective had no reason to find. What is not specific to OTFS is the workflow: an LLM agent exploring an implementation space under real hardware limits, with the cost of every choice measured rather than assumed.",
-    "date": "2026-10-20"
+    "date": "2026-10-20",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "9ae0799c47d74493fcc44af1601333cc",
@@ -1961,7 +2031,9 @@
     },
     "source_region": "Other",
     "summary": "Wireless Digital Twins are emerging as a key enabler for predictive network control in 6G Vehicle-to-Infrastructure (V2I) systems. However, closed-loop V2I DTs face two dual-stage communication bottlenecks arising from model parameter exchange for V2I DT reconstruction and multi-service V2I traffic delivery after each reconstruction. This paper proposes a closed-loop dual-stage End-to-End (E2E) latency optimization framework that integrates Compressed Personalized Federated Learning with a unified Large-Language-Model-guided Multi-Agent Reinforcement Learning approach. A CPFL-enabled decision-oriented V2I DT is first constructed by jointly predicting Path Loss (PL) and Quality-of-Experience (QoE)-oriented Key Performance Indicators (KPIs). Then the framework comprises two temporally coupled but latency-wise distinct optimization stages: Stage I minimizes the joint Uplink (UL) and Downlink (DL) E2E transmission latency of compressed shared backbone's parameters, and Stage II minimizes the service-aware E2E latency of multi-service V2I traffic. As the two stages share aligned agent roles and action space, we develop a unified Semantic-Aware Guidance-Enhanced Multi-Agent Proximal Policy Optimization framework, in which the LLM acts as a training-time semantic planner that provides high-level traffic splitting and power allocation guidance to reduce inefficient exploration, while the MARL agents execute feasible low-level actions. Simulation results demonstrate that the proposed framework enables efficient V2I DT reconstruction and significantly reduces both E2E latency for DT reconstruction and multi-service V2I traffic. The proposed SAGE-MAPPO supports cross-stage policy reuse by sequentially solving the two stages within each DT update cycle, which accelerates convergence relative to the existing baselines and facilitates timely DT updates in dynamic V2I scenarios.",
-    "date": "2026-10-16"
+    "date": "2026-10-16",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "87928620463975b67b68874d09a36b9a",
@@ -2018,7 +2090,9 @@
     },
     "source_region": "EU",
     "summary": "Event: 6G-DALI Hackathon \u2013 Connect, Experiment and Share through the 6G Data Space Conference: IEEE CloudNet 2026 Location: Athens, Greece Organisers: 6G-DALI project, in collaboration with NATWORK Event announcement: https://6gdali.eu/6g-dali-hackathon-connect-experiment-and-share-through-the-6g-data-space/ [\u2026] The post 6G-DALI Hackathon \u2013 Connect, Experiment and Share through the 6G Data Space appeared first on SNS JU .",
-    "date": "2026-10-15"
+    "date": "2026-10-15",
+    "category": "Policy & Alliances",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "246c031e0e8ef46f185a85cff728581a",
@@ -2085,7 +2159,9 @@
     },
     "source_region": "EU",
     "summary": "6G KVIs \u2013 SNS Projects Target Values and Survey Results 2026 \u2013 New SNS JU White Paper (October 2026) The Smart Networks and Services Joint Undertaking (SNS JU) Test, Measurement, [\u2026] The post 6G KVIs \u2013 SNS Projects Target Values and Survey Results 2026 \u2013 New SNS JU White Paper (October 2026) appeared first on SNS JU .",
-    "date": "2026-10-13"
+    "date": "2026-10-13",
+    "category": "Policy & Alliances",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "56ff8a784cb2fc8ad4dfb189a592c430",
@@ -2096,7 +2172,9 @@
     "ai_insights": null,
     "source_region": "Other",
     "summary": "SK\ud154\ub808\ucf64\uc774 \ud55c\uad6d\uc778\ud130\ub137\uc9c4\ud765\uc6d0(KISA)\uc640 \ud611\ub825\ud574 \uc5d0\uc774\ub2f7(A.) \uc804\ud654\uc5d0 \u2018\uc74c\uc131\uc2a4\ud338 \uc2e0\uace0\u2019 \uae30\ub2a5\uc744 \uc774\ub3d9\ud1b5\uc2e0\uc0ac \uc911 \ucd5c\ucd08\ub85c \uc801\uc6a9\ud588\uc2b5\ub2c8\ub2e4. \uadf8\ub3d9\uc548 \uc2a4\ud338 \uc804\ud654\ub97c \ubc1b\uc740 \ud654\uba74\uc5d0\uc11c \ubc14\ub85c \uc2e0\uace0\ud558\ub294 \uac04\ud3b8 \uc2e0\uace0 \uc11c\ube44\uc2a4\ub294 \uc77c\ubd80 \ub2e8\ub9d0 \uc81c\uc870\uc0ac\uc758 \uae30\ubcf8 \uc804\ud654 \uc571\uc5d0\uc11c\ub9cc \uc81c\uacf5\ub410\uc73c\ub098, \uc774\ubc88\uc5d0 The post \uc5d0\uc774\ub2f7 \uc804\ud654\uc5d0 KISA \uc74c\uc131\uc2a4\ud338 \uc2e0\uace0 \uae30\ub2a5\uc774 \ucd94\uac00\ub418\uc5c8\uc2b5\ub2c8\ub2e4 first appeared on SK\ud154\ub808\ucf64 \ub274\uc2a4\ub8f8 .",
-    "date": "2026-10-12"
+    "date": "2026-10-12",
+    "category": "Vendor & Carrier Trials",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "353eb458b5ee12ab6e104353ee90f7db",
@@ -2156,7 +2234,9 @@
     },
     "source_region": "Other",
     "summary": "Emerging healthcare services, such as real-time diagnostics, remote health monitoring and computer-assisted surgery, require stringent Quality of Service (QoS) guarantees while operating under limited and heterogeneous edge resources. Existing Internet of Medical Things (IoMT) orchestration methods primarily focus on communication metrics such as latency and bandwidth, while overlooking edge resource constraints and dynamic adaptation to workload and user mobility. This paper presents a novel resource-slicing-based adaptive orchestration framework that integrates 5G network slicing (NS), resource-aware orchestration, and mobility-aware task offloading into a single adaptive system. IoMT services are assigned to distinct 5G network slices while jointly considering CPU capacity, memory availability and amount of storage, enabling more efficient service placement and execution. In addition, the system supports user mobility and dynamic task offloading to maintain service continuity under changing network conditions. SimPy-based simulation demonstrates that the proposed method enhances service deployment efficiency, reduces request blocking, and improves user acceptance while maintaining reliable performance across diverse IoMT scenarios.",
-    "date": "2026-10-12"
+    "date": "2026-10-12",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "eecf4fe774bea267cfcf210d4a63bef5",
@@ -2219,7 +2299,9 @@
     },
     "source_region": "Other",
     "summary": "Terrestrial network (TN) failures during disasters can overload surviving base stations (BSs) and disrupt emergency services. A non-terrestrial network (NTN) provides fallback, but its feeder link can become a bottleneck as users migrate. This paper studies post-disaster network resilience through service-priority-aware orchestration of constrained NTN feeder capacity in a post-failure snapshot. A lightweight Cross-Entropy Method (CEM) tunes feeder, offload, and user-ranking parameters offline, not as an online artificial intelligence (AI) controller. A Python system-level simulator sweeps operating regions under abstract TN-NTN link and queueing models. Gains depend on failure severity. At a 180-Mbps feeder under total TN outage, the proposed policy increases the absolute emergency-weighted continuity metric Cemg from 0.399 to 0.666 relative to the matched rule baseline with uniform feeder scaling (paired gain: 0.267; 95% bootstrap CI: [0.264, 0.271]); mild damage can reduce aggregate continuity. Offline CEM feeder-weight tuning further improves severe-failure continuity over fixed service priorities, whereas tuned offload and user ranking provide no detectable incremental gain.",
-    "date": "2026-10-12"
+    "date": "2026-10-12",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "6b4083d72900e3f3e557211b83a833d9",
@@ -2278,7 +2360,9 @@
     },
     "source_region": "US",
     "summary": "Many 6G use cases such as tactile Internet and eXtended reality applications would simultaneously require a high data rate and low latency wireless connectivity.It is increasingly being realized that the current transport protocols relying on packet loss and delay are insufficient to satisfy the data rate and latency requirements of such applications. To address this problem, we propose RAPID, a transport layer solution designed for private 5G edge networks, where the bottleneck is located at the base station. We show that by regulating the send rate to maintain a target physical resource block utilization, we can achieve high data rate, low latency communication. We design a simple yet effective policy that adapts to the dynamic nature of wireless channel conditions. In a multi-UE scenario with two RAPID flows and one TCP Cubic flow, our testbed results show that RAPID flows achieve significant improvements in one-way delay, i.e., 72x and 55x lower compared to TCP Cubic, with negligible packet loss at the cost of modest goodput reductions of 16% and 27%, respectively.",
-    "date": "2026-10-09"
+    "date": "2026-10-09",
+    "category": "Academic Research",
+    "time_horizon": "near-term"
   },
   {
     "article_id": "9663a7ebd9213fdaf0f6c57f6b481902",
@@ -2338,7 +2422,9 @@
     },
     "source_region": "Other",
     "summary": "Low Earth Orbit (LEO) satellite constellations are expected to play a key role in future 6G Non-Terrestrial Networks (NTNs), where dense deployments enable cooperative multi-satellite processing for communication and positioning. While existing works have addressed communication and localization objectives separately, the correlation and alignment between these objectives remain largely unexplored. In this paper, we investigate the correlation between Spectral Efficiency (SE) and positioning accuracy in cooperative multi-LEO satellite clusters. We consider an uplink direct-to-device scenario in which multiple satellites jointly process user signals and evaluate cluster performance using SE and Position Error Bound (PEB) metrics. We derive Time-of-Arrival (TOA)-based and Doppler-based PEBs, while communication performance is quantified through the achievable SE under joint signal processing. Using realistic LEO constellation simulations, we demonstrate that for clusters of seven satellites, SE exhibits a strong negative correlation with Doppler-based PEB (correlation coefficient of $-0.72$). In contrast, its correlation with TOA-based PEB is notably weaker, ranging between $-0.55$ and $-0.37$. These findings suggest that communication-oriented LEO clusters are largely compatible with Doppler-based positioning, but not necessarily with TOA-based positioning.",
-    "date": "2026-10-09"
+    "date": "2026-10-09",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "1b98874baa45f1495b65a3d24b374368",
@@ -2399,7 +2485,9 @@
     },
     "source_region": "Other",
     "summary": "Anticipated applications of beyond sixth-generation (B6G) mobile broadband networks will require the co-design of communication and control subsystems within the network architecture. Existing co-design approaches are predominantly optimization-driven, integrating subsystems through joint optimization problems. While this approach is effective in relatively simple systems, such formulations present challenges in (i) modular subsystem representations, (ii) tracing the propagation of requirements across subsystems, and (iii) systematically analyzing design-space feasibility, particularly as the number and complexity of interacting subsystems increase. In this article, we present a compositional perspective on co-design based on the formal theory of co-design. We examine how the notion of composition introduced by this theory can address the challenges of the conventional optimization-driven approach. Building on this perspective, we propose a composition-driven methodology for communication-control co-design in B6G networks and illustrate it through a wireless-assisted robotic control case-study. We then discuss how the composition-driven and optimization-driven co-design approaches can complement each other and why this complementarity may be beneficial for B6G networks. Finally, we identify key research challenges and future directions toward the practical adoption of the proposed methodology.",
-    "date": "2026-10-07"
+    "date": "2026-10-07",
+    "category": "Academic Research",
+    "time_horizon": "long-term"
   },
   {
     "article_id": "73740aa906cd5dce0c06733f7b497cc2",
@@ -2460,7 +2548,9 @@
     },
     "source_region": "Other",
     "summary": "Future 6G networks are expected to operate as intelligent and autonomous ecosystems where monitoring, prediction, and control are integrated into continuous self-optimization loops. However, many digital-twin-based network management approaches still act mainly as synchronized replicas of the network. They observe the state, report degradation, and trigger corrective action only after performance risk has appeared. This leaves a gap between the vision of a cognitive digital twin (CDT) and the behavior of conventional reactive control loops. In this paper, we propose a Predictive Cognitive Digital Twin (PCDT) framework that closes the loop from observation to predictive cognition to proactive resource control. PCDT maintains a persistent traffic world model, forecasts near-future load, and allocates capacity for the predicted horizon peak before a Service Level Agreement (SLA) violation occurs. Evaluated on a real-world traffic trace, PCDT achieves the lowest allocation error among all benchmarked baseline frameworks, reducing MAE by 43% and RMSE by 32% relative to the best baseline (reactive control). Relative to the threshold heuristic, the only baseline with zero violations, PCDT reduces mean allocated capacity by 50%, reconfiguration churn by 56%, and total operating cost by 50%, indicating substantially more efficient performance. These results show the proposed framework advances the digital twin (DT) operation mechanism from a passive representation towards a cognitive, proactive control, and \"intent-aware\" mechanism aligned with autonomous 6G network vision.",
-    "date": "2026-10-07"
+    "date": "2026-10-07",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "6c30734939b01e578f5f5aa35564f023",
@@ -2522,7 +2612,9 @@
     },
     "source_region": "EU",
     "summary": "The definition of the sixth generation mobile communication is in the full swing. Mobile communication aims for the convergence of physical, human and digital world. Research project 6G NeXt is considering two demanding use cases, holographic communications and drones anti-collision system, which set heterogeneous requirements on the communication as well as the computing infrastructure. In both use cases, the clients are widely spread in the network and are cooperatively interacting with each other. Especially for holographic communication, also high processing power is required. This makes a high-speed distributed backbone computing infrastructure, which realises the concept of split-computing, inevitable. Furthermore, tight integration between processing facilities and wireless network is required in order to provide adequate quality of service to the users. This paper illustrates the use case scenarios and their requirements. Afterwards, an appropriate solution approach to realise those is elaborated. Here, the novel technological approaches are discussed based on the developed overall communication and computing architecture.",
-    "date": "2026-10-06"
+    "date": "2026-10-06",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "29cb7c183b5d292224a9080916a9c846",
@@ -2584,7 +2676,9 @@
     },
     "source_region": "EU",
     "summary": "Open Radio Access Network (O-RAN) architectures extend programmability in next-generation cellular networks through Near-Real-Time and Non-Real-Time RAN Intelligent Controllers (RICs), enabling AI/ML-driven xApps and rApps to optimize network behavior dynamically. However, validating automated closed-loop control algorithms in live environments presents significant operational risks and deployment costs. To address this challenge, this paper introduces the O-RAN Digital Twin (ONDT), a modular, virtualized, and cloud-native experimentation framework developed as a 6G enabler within the SNS SUNRISE-6G project. We present the ONDT architecture and its end-to-end experimentation workflows, showing how the framework automates O-RAN-compliant rApp/xApp onboarding, RAN scenario configuration and initialization, Key Performance Metric (KPM) collection, and closed-loop control validation. Experimental validation using Juniper RIC platforms and the Keysight RICtest emulation framework demonstrates ONDT ability to provide an isolated and reproducible environment for KPM monitoring, cell ON/OFF control, automated dataset generation, and rApp/xApp validation.",
-    "date": "2026-10-06"
+    "date": "2026-10-06",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "c20a0d7270f1559fedc539f0ba037cb5",
@@ -2650,7 +2744,9 @@
     },
     "source_region": "Other",
     "summary": "As mobile communications cross the threshold from 5G to 6G, the 3GPP has entered a decisive phase. Following the Technical Specification Group (TSG) plenary meetings of June 2026 and the associated 6G workshop in Singapore, the Release-20 study phase is now well underway across all three TSGs: Radio Access Network (RAN), Service and System Aspects (SA), and Core Network and Terminals (CT). Concurrently, the timeline for the first normative 6G specifications in Release 21 has been established. Rather than offering another technology vision, or a chronological account of committee progress, this article asks what the first body of agreed 6G material tells us. We review service requirements, system architecture, the emerging radio interface, native AI, ISAC, non-terrestrial networks (NTN), and core-network protocols, tracing how each moves from study item toward specification. Read across the three TSGs, this material also supports seven cross-cutting lessons: AI has moved from a feature to a primitive spanning every stage, non-terrestrial access has crossed from overlay to substrate, and connectivity is now one objective among three alongside computing and sensing; the industry favors deployability over redesign, with spectrum access and site reuse, rather than waveform innovation, appearing to be the tighter constraint; and standardization targets AI workflows rather than AI models, with testability across vendors recurring as a decisive criterion for which techniques survive. Because the material spans very different stages of maturity, every item cited is tagged with its status at a single snapshot date (approved, draft, individually proposed, or vendor-demonstrated), and the lessons are offered as the authors' synthesis rather than as 3GPP positions. We close with the road toward trials and commercial launch around 2030, and with the open questions these lessons help prioritize.",
-    "date": "2026-10-05"
+    "date": "2026-10-05",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "c50df761a6138f39ff95b266672fda10",
@@ -2711,7 +2807,9 @@
     },
     "source_region": "Other",
     "summary": "Reconfigurable Intelligent Surfaces (RISs) offer a promising paradigm to mitigate blockage and extend millimeter-wave coverage in 6G multi-cell networks. However, dynamically allocating shared RIS infrastructure across competing base stations is an NP-hard problem posing severe scalability bottlenecks. In this paper, we propose a scalable framework combining Graph Neural Networks (GNNs) with Deep Reinforcement Learning (DRL) for dynamic shared RIS orchestration. By formulating allocation as a Markov Decision Process, we introduce a physical topology sparsification strategy that prunes dense channel matrices into a sparse tripartite graph. This pruning reduces edge density by 77% and removes representation noise, thereby improving global coverage probability while reducing computational complexity. Our relational message-passing architecture naturally generalizes to arbitrary network dimensions without model retraining. Furthermore, structural ablation studies reveal that physical path loss localizes surface dependencies, enabling a highly efficient localized graph design with linear computational scaling. Extensive simulations in dense urban environments demonstrate that under strict infrastructure budget constraints, the proposed GNN-DRL framework consistently outperforms greedy heuristic baselines by up to ~12% in coverage while delivering faster inference speed via GPU acceleration.",
-    "date": "2026-10-05"
+    "date": "2026-10-05",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
   },
   {
     "article_id": "543af50cc4f8f480a3bdb24557e425ae",
@@ -2770,6 +2868,72 @@
     },
     "source_region": "Other",
     "summary": "Accurate and low-complexity indoor localization is important for location-based services in fifth generation (5G) and sixth generation (6G) networks, where positioning devices operate under limited computational budgets and non conditions. Indoor localization has been studied widely using traditional signal-level localization approaches. However, these techniques often show degraded performance in on-line-of-sight (NLoS) scenarios. Recently, artificial intelligence (AI)-based techniques, including transformers, have been applied to address these challenges. While transformer-based architectures can capture the dependencies within the measurements collected from distributed access points (APs), their high computational complexity results in a large number of multiply-accumulate operations and long inference time. In contrast, lightweight recurrent and convolutional models trade this cost for degraded accuracy. In this paper, we propose LocAttMamba, a low-complexity localization framework in which the channel impulse response (CIR) and time-based features of each AP are processed by a separate Mamba encoder with near-linear complexity, and the resulting per-AP embeddings are fused through a multi-head attention layer that weights each AP according to its importance at every time step. The framework jointly predicts the user location and its per-axis uncertainty, which is refined through a post-hoc calibration step. We evaluate the proposed framework using two real-world 5G and ultra-wideband (UWB) measurement datasets. Our numerical results reveal that LocAttMamba obtains a mean two-dimensional (2-D) positioning error of 1.004 m and 0.599 m, respectively, on 5G and UWB datasets, outperforming the second-best benchmark by 9.79% and 5.82%, while requiring the fewest multiply-accumulate operations among all evaluated models and being 4.4-16 times faster than the transformer-based benchmarks.",
-    "date": "2026-10-05"
+    "date": "2026-10-05",
+    "category": "Academic Research",
+    "time_horizon": "mid-term"
+  },
+  {
+    "article_id": "3885a9700ece70f3ed241b27a9eeb38a",
+    "source": "ArXiv CS Networking",
+    "title": "Distributed Quantum-Assisted Robust AoII Minimization in Satellite-Ground Integrated Edge Networks",
+    "link": "https://arxiv.org/abs/2610.05651v2",
+    "score": 3,
+    "ai_insights": {
+      "is_6g_relevant": true,
+      "source_region": "Other",
+      "summary": "This article explores mission-critical 6G edge applications within Satellite-Ground Integrated Networks (SAGIN), introducing a robust optimization framework called SENTINEL. It shifts focus from 'Age of Information' (AoI) to 'Age of Incorrect Information' (AoII) to ensure data accuracy in disaster-response and autonomous systems. The paper leverages hybrid quantum-classical computing (QAOA and ADMM) to solve complex scheduling and bandwidth allocation problems under stochastic link disruptions.",
+      "overall_6g_importance": 7,
+      "6g_topics": [
+        "NTN",
+        "cloud-edge integration",
+        "network automation",
+        "semantic communications"
+      ],
+      "impact_dimensions": {
+        "research_intensity": 5,
+        "standardization_influence": 2,
+        "industrial_deployment": 1,
+        "spectrum_policy_signal": 1,
+        "ecosystem_maturity": 2
+      },
+      "time_horizon": "long-term",
+      "world_power_impact": {
+        "US": 4,
+        "EU": 3,
+        "China": 4,
+        "Japan": 2,
+        "Korea": 2,
+        "India": 2
+      },
+      "emerging_concepts": [
+        "Age of Incorrect Information (AoII)",
+        "Satellite-Ground Integrated Networks (SAGIN)",
+        "Quantum-Assisted Optimization (QAOA)",
+        "QUBO mapping for Network Scheduling",
+        "Minimax Robust Scheduling"
+      ],
+      "key_evidence": [
+        "Adopts Age of Incorrect Information (AoII) to penalize both duration and magnitude of estimation errors in 6G networks.",
+        "Formulates the first network-level, multi-node AoII minimization problem over SAGIN.",
+        "Proposes SENTINEL, a distributed hybrid quantum-classical framework using Ising Hamiltonians.",
+        "Utilizes ADMM-based coordination to bridge satellite and ground domains for resource allocation.",
+        "Provides certified worst-case AoII performance guarantees over all disruption scenarios."
+      ],
+      "standardization_context": {
+        "tdoc_refs": [],
+        "work_items": [],
+        "target_release": "Release 21",
+        "working_groups": [
+          "RAN1",
+          "SA2"
+        ]
+      },
+      "impact_score": 7
+    },
+    "source_region": "Other",
+    "summary": "Mission-critical edge applications in 6G-and-beyond networks, such as autonomous systems, disaster response, and infrastructure monitoring, require that the edge decision-maker's estimate of a monitored process remain correct, not merely up to date. Satellite-ground integrated networks (SAGIN) often provide the only connectivity in infrastructure-limited or disaster-affected regions, yet satellite handover and shadowing interrupt links, during which the process may change state several times, leaving the edge node's estimate substantially wrong. Age of information (AoI) tracks only elapsed time and cannot distinguish a harmless delay from a dangerous error. We instead adopt the age of incorrect information (AoII), which penalizes both the duration and magnitude of estimation error, and formulate, to our knowledge, the first network-level, multi-node AoII minimization problem over SAGIN under stochastic handover and shadowing. We propose SENTINEL, a distributed hybrid quantum-classical framework that jointly schedules update rates, satellite-to-base-station associations, and bandwidth allocation to minimize the worst-case time-average AoII. Because AoII is history dependent, it resists per-slot optimization; a renewal-interval decomposition that separates source dynamics from channel disruption yields a closed-form AoII cost per inter-delivery interval. The resulting robust scheduling problem, VANGUARD, is formulated as a QUBO, mapped to an Ising Hamiltonian, and solved via distributed QAOA with ADMM-based coordination across satellite and ground domains. Every returned schedule carries a certified worst-case AoII over all disruption scenarios. Simulations show that SENTINEL outperforms learning-based and random baselines, matches a state-aware threshold policy in small networks while additionally providing a worst-case guarantee, and remains close to an exact minimax reference.",
+    "date": "2026-10-05",
+    "category": "Academic Research",
+    "time_horizon": "long-term"
   }
 ]

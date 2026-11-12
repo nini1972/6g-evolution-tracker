@@ -44,10 +44,10 @@ The tracker monitors official 3GPP technical standardization activities:
 
 A modern, responsive dashboard built with vanilla JS + CSS (glassmorphism style), featuring:
 
-- AI-generated summaries and impact scores
-- Dynamic search and source filtering
-- Quarterly momentum data (normalized 0–5 scale)
-- Source → Target Region Influence Map (heatmap)
+- **Technology Readiness Matrix & IMT-2030 Horizon Roadmap** — Lab-to-Commercial bubble quadrant + Near/Mid/Long-term milestone board
+- **WRC-27 Spectrum & 3GPP Release-21 Watchlist** — Live 3GPP WG heat, target release breakdown, and spectrum policy alerts
+- **Interactive Signal Dossier Modal & Cross-Filtering** — 5-axis strategic dimensions, geopolitical footprint, category tabs (Vendor Trials, Academic Research, Policy & Alliances, Media), 90-day archive toggle, and one-click `.md` report export
+- Quarterly momentum data (normalized 0–5 scale) & Source → Target Region Influence Map
 - Automatic updates via GitHub Pages deployment
 
 All data is generated automatically and published to the `gh-pages` branch.
@@ -165,6 +165,14 @@ The 6G Evolution Tracker exposes its intelligence via a FastMCP server, allowing
 
 6. **`get_emerging_6g_concepts`** — Get trending 6G concepts
    - Parameters: `min_frequency` (minimum mentions, default 2)
+
+7. **`compare_6g_technologies`** — Compare tracked 6G domains across Research vs. Commercial Deployment & Readiness Quadrants
+
+8. **`get_imt2030_roadmap`** — Retrieve Near-Term (2026–27), Mid-Term (2028–29), and Long-Term (2030+) roadmap milestones
+
+9. **`get_wrc27_spectrum_watchlist`** — Retrieve WRC-27 spectrum signals, active 3GPP Working Groups, target releases, and TDoc references
+
+10. **`generate_stakeholder_briefing`** — Compile a citation-linked Markdown executive briefing filtered by `focus_region` or `category`
 
 ### Usage with Claude Desktop
 

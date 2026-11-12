@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 import google.genai as genai
 
-from config.feeds import SOURCE_LANGUAGE
+from config.feeds import SOURCE_LANGUAGE, classify_source_category
 from config.prompts import ANALYSIS_PROMPT_TEMPLATE
 from fetchers.hybrid_fetcher import HybridFetcher
 from pipeline.utils import (
@@ -49,6 +49,7 @@ logger = structlog.get_logger()
 # ⚙️ Configuration
 RELEVANCE_THRESHOLD = 2
 MAX_CONCURRENT_AI_CALLS = 5
+MAX_CANDIDATES_PER_SOURCE = 12
 _ai_semaphore: Optional[asyncio.Semaphore] = None
 
 # Global fetcher instance (shared across the run)
@@ -296,6 +297,12 @@ async def process_feeds(
             print(f"📭 {source}: No new keyword-matching updates this cycle.\n")
             continue
 
+        # Prioritize highest-scoring candidates and cap per-source volume
+        candidate_entries.sort(
+            key=lambda e: e.get("_relevance_score", 0), reverse=True
+        )
+        candidate_entries = candidate_entries[:MAX_CANDIDATES_PER_SOURCE]
+
         # Run AI enrichment concurrently for all candidates in this feed
         print(
             f"  ✨ Generating AI insights for {len(candidate_entries)} articles "
@@ -382,6 +389,7 @@ async def process_feeds(
                 {
                     "article_id": hash_url(article_url),
                     "source": source,
+                    "category": classify_source_category(source),
                     "title": entry.get("title", ""),
                     "link": article_url,
                     "score": entry.get("_relevance_score", 0),

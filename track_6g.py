@@ -162,19 +162,23 @@ async def main_async() -> None:
                 DATE,
                 standardization_data,
                 executive_briefing=briefing_html,
+                archive_articles=recent_articles,
             )
             current_matrix = generate_source_target_matrix(all_processed)
             aggregate_momentum(all_processed)
-            update_historical_intelligence(standardization_data, current_matrix, DATE)
+            update_historical_intelligence(
+                standardization_data,
+                current_matrix,
+                DATE,
+                articles=all_processed,
+            )
         else:
-            # Quiet cycle: no new articles this run. Use the historical window
-            # so that concepts, evidence, and topic-frequency panels remain
-            # populated on the dashboard instead of showing empty states.
             export_to_json(
                 articles_for_dashboard,
                 DATE,
                 standardization_data,
                 executive_briefing=briefing_html,
+                archive_articles=recent_articles,
             )
 
         # Persist cache
