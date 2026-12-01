@@ -3187,6 +3187,156 @@
           }
         }
       }
+    },
+    {
+      "date": "2026-12-01",
+      "data": {
+        "release_21_progress": {
+          "total_work_items": 45,
+          "completed": 15,
+          "in_progress": 25,
+          "postponed": 5,
+          "progress_percentage": 33.3,
+          "last_updated": "2026-12-01",
+          "data_source": "sample",
+          "work_items_by_group": {
+            "RAN1": {
+              "total": 12,
+              "completed": 4,
+              "in_progress": 7,
+              "postponed": 1,
+              "progress": 33.3
+            },
+            "RAN2": {
+              "total": 8,
+              "completed": 3,
+              "in_progress": 4,
+              "postponed": 1,
+              "progress": 37.5
+            },
+            "SA2": {
+              "total": 10,
+              "completed": 5,
+              "in_progress": 4,
+              "postponed": 1,
+              "progress": 50.0
+            },
+            "SA6": {
+              "total": 8,
+              "completed": 2,
+              "in_progress": 5,
+              "postponed": 1,
+              "progress": 25.0
+            },
+            "RAN3": {
+              "total": 7,
+              "completed": 1,
+              "in_progress": 5,
+              "postponed": 1,
+              "progress": 14.3
+            }
+          }
+        },
+        "recent_meetings": [
+          {
+            "meeting_id": "TSGR1_128",
+            "working_group": "RAN1",
+            "date": "2026-12-01",
+            "location": "3GPP",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGR1_128b",
+            "working_group": "RAN1",
+            "date": "2026-12-01",
+            "location": "3GPP",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGR1_127",
+            "working_group": "RAN1",
+            "date": "2026-12-01",
+            "location": "3GPP",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGS2_180_Stockholm_2027-04",
+            "working_group": "SA2",
+            "date": "2026-12-01",
+            "location": "Stockholm 2027-04",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGS2_179_Incheon_2027-02",
+            "working_group": "SA2",
+            "date": "2026-12-01",
+            "location": "Incheon 2027-02",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          },
+          {
+            "meeting_id": "TSGS2_178-AH-e_Electronic_2027-01",
+            "working_group": "SA2",
+            "date": "2026-12-01",
+            "location": "Electronic 2027-01",
+            "key_agreements": [],
+            "tdoc_references": [],
+            "sentiment": "neutral",
+            "data_source": "live"
+          }
+        ],
+        "work_items_by_group": {
+          "RAN1": {
+            "total": 12,
+            "completed": 4,
+            "in_progress": 7,
+            "postponed": 1,
+            "progress": 33.3
+          },
+          "RAN2": {
+            "total": 8,
+            "completed": 3,
+            "in_progress": 4,
+            "postponed": 1,
+            "progress": 37.5
+          },
+          "SA2": {
+            "total": 10,
+            "completed": 5,
+            "in_progress": 4,
+            "postponed": 1,
+            "progress": 50.0
+          },
+          "SA6": {
+            "total": 8,
+            "completed": 2,
+            "in_progress": 5,
+            "postponed": 1,
+            "progress": 25.0
+          },
+          "RAN3": {
+            "total": 7,
+            "completed": 1,
+            "in_progress": 5,
+            "postponed": 1,
+            "progress": 14.3
+          }
+        }
+      }
     }
   ],
   "matrix_snapshots": [
@@ -3669,6 +3819,59 @@
     },
     {
       "date": "2026-11-12",
+      "matrix": {
+        "US": {
+          "US": 1432,
+          "EU": 912,
+          "China": 914,
+          "Japan": 791,
+          "Korea": 795,
+          "India": 569
+        },
+        "EU": {
+          "US": 1627,
+          "EU": 2977,
+          "China": 1374,
+          "Japan": 1283,
+          "Korea": 1248,
+          "India": 972
+        },
+        "China": {
+          "US": 134,
+          "EU": 104,
+          "China": 214,
+          "Japan": 104,
+          "Korea": 118,
+          "India": 67
+        },
+        "Japan": {
+          "US": 54,
+          "EU": 38,
+          "China": 61,
+          "Japan": 115,
+          "Korea": 61,
+          "India": 31
+        },
+        "Korea": {
+          "US": 44,
+          "EU": 44,
+          "China": 64,
+          "Japan": 48,
+          "Korea": 100,
+          "India": 28
+        },
+        "India": {
+          "US": 12,
+          "EU": 6,
+          "China": 6,
+          "Japan": 6,
+          "Korea": 6,
+          "India": 30
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
       "matrix": {
         "US": {
           "US": 1432,
